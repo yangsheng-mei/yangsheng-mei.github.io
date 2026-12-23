@@ -1,7 +1,10 @@
 ---
-title: "Photography"
-pagetitle: "Photography"
+title: "Beyond Economics"
 lang: en
 ---
 
-My photography interests are now part of [Beyond Economics](personal.qmd#photography).
+[Continue to Beyond Economics](personal.qmd)
+
+```{=html}
+<script>location.replace("personal.html")</script>
+```
