@@ -22,6 +22,16 @@ A family history from Yanmen Pass to Taiyuan, pieced together from household sto
 
 [Read in English](family-history.qmd) · [中文原文](family-history-zh.qmd){lang=zh-CN hreflang=zh-CN}
 
+## Independent game
+
+### [The Poet’s Dice](poets-dice.html)
+
+In development · A Chinese-language card game about poetry and place
+
+A traveler has fifty years and room for only a few images. Which would you keep, smoke from a kitchen in the Qinling Mountains or the old elm back home?
+
+[Read the design journal in Chinese](poets-dice.html#index)
+
 ## MMA {#mma}
 
 I train in mixed martial arts, from putting together a jab, a cross, and a left hook in Muay Thai to working my way past a partner’s legs in Brazilian jiu-jitsu. I like the small discoveries in practice. A partner takes half a step closer and I have to judge the distance all over again.

@@ -22,6 +22,16 @@ lang: zh-CN
 
 [阅读中文原文](family-history-zh.qmd) · [Read in English](family-history.qmd){lang=en hreflang=en}
 
+## 独立游戏
+
+### [诗人的骰子](poets-dice.html)
+
+开发中 · 中文文字卡牌游戏
+
+如果只能再带走一件东西，你会选择秦岭的炊烟，还是故乡的老榆树？我正在尝试用一场五十年的旅行，看看一个人会反复选择哪些意象。
+
+[阅读开发手记 01–21](poets-dice.html#index)
+
 ## MMA {#mma}
 
 我在练习综合格斗（MMA），从泰拳的刺拳、后手直拳和左勾拳，到巴西柔术里怎样从对手的两腿之间脱身。我喜欢训练时那些细小的发现。同一套动作，搭档站近半步，距离就得重新判断。

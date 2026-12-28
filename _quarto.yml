@@ -5,6 +5,7 @@ project:
     - "*.qmd"
   resources:
     - CNAME
+    - poets-dice.html
     - atlas.js
     - urban-memory-atlas.html
     - family-history-assets/**
