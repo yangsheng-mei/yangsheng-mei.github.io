@@ -24,13 +24,13 @@ A family history from Yanmen Pass to Taiyuan, pieced together from household sto
 
 ## Independent game {#poets-journey}
 
-### [The Poet’s Journey](poets-journey.html)
+### [The Poet’s Journey](poets-journey.html?v=0.82)
 
-Chinese-language text game · Playtest 0.7.1 · 15–25 minutes
+Chinese-language text game · Playtest 0.82 · 15–25 minutes
 
-At fifteen, you set out with six images from childhood. Visit Su Shi in Mizhou or spend all five years in Shanyin. Write one poem each year, then challenge your younger self.
+At fifteen, you set out with six images from childhood. See the sea in Qingdao, write with Du Fu in Chengdu, or stay another year in Mizhou to revisit a poem with Su Shi. You have ten cities to explore and five years to live through, one poem at a time.
 
-[Play in Chinese](poets-journey.html){.btn .btn-primary} · [Send feedback](mailto:ymei3@student.gsu.edu?subject=Poets%20Journey%200.7.1)
+[Play in Chinese](poets-journey.html?v=0.82){.btn .btn-primary} · [Send feedback](mailto:ymei3@student.gsu.edu?subject=Poets%20Journey%200.82)
 
 [Read the original design journal for The Poet’s Dice (in Chinese)](poets-dice.html#index)
 
