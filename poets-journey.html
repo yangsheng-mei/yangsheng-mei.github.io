@@ -1,0 +1,500 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>诗人的旅程 · 第七版 · 0.7.1</title><meta name="description" content="从十五岁开始，每年写一首诗。带上六件童年记忆，在山阴、密州与历城遇见诗人。梅阳生独立开发的中文文字游戏。"><meta property="og:title" content="诗人的旅程 · 在线试玩"><meta property="og:description" content="五年，三座城。你会把什么写进诗里？"><meta property="og:url" content="https://yangshengmei.com/poets-journey.html">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f3ea;color:#1b343a;font:18px/1.8 Georgia,"Songti SC","STSong",serif}main{width:min(920px,92%);margin:auto;padding-bottom:50px}header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}header,footer{padding:16px 0;border-bottom:1px solid #c8c6b9}footer{margin-top:38px;border-top:1px solid #c8c6b9;border-bottom:none}.seal{display:inline-grid;place-items:center;width:32px;height:32px;background:#a3402d;color:white;border:3px double #fff6eb;transform:rotate(-5deg);margin-right:9px}button,small,.meta,footer,label,summary{font:14px/1.65 system-ui;color:#526368}button,summary{cursor:pointer}button{background:#fffdf6;border:1px solid #b9bdb1;color:#173d43;border-radius:5px;padding:10px 16px;font-size:16px;transition:.16s}button:hover,button:focus-visible{border-color:#ad4a31;color:#a3402d;box-shadow:0 2px 6px #1f3b4110}button:disabled{opacity:.45;cursor:default}header button,footer button,.plain{background:none;border:none;font-size:14px;padding:6px}.go,.on{background:#17424a;border-color:#17424a;color:white}.go:hover,.on:hover{background:#22565b;color:white}.go{padding:12px 24px}.on small,.go small{color:#eee8d1}.hero{position:relative;overflow:hidden;background:#f1e6cc;margin:22px 0;border-radius:6px}.hero svg{display:block;width:100%;height:clamp(160px,23vw,260px)}.hero div{position:absolute;top:11%;left:5%}.hero h1{font-size:clamp(33px,5.3vw,56px);letter-spacing:.08em;margin:4px 0}.hero small,.red,b{color:#a3402d}.hero small{letter-spacing:.15em}.hero.compact svg{height:146px}.compact h1{font-size:32px}h1,h2,h3{line-height:1.4;font-weight:500;margin:16px 0}h2{font-size:28px}h3{font-size:21px}p{margin:10px 0}section,details,.card{background:#fffdf7;border:1px solid #d7d5c7;border-radius:6px;padding:20px;margin:14px 0}aside{padding:12px 18px;background:#e6ebe4;border-left:3px solid #48736d;margin:16px 0}summary{font-size:16px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px;margin:16px 0}.grid button{text-align:left;padding:16px;min-height:80px;font:20px/1.5 Georgia,"Songti SC",serif}.grid small{display:block;margin-top:6px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}.chip{display:inline-block;background:#e6e8df;padding:3px 10px;font:14px/1.7 system-ui;margin:3px 5px 3px 0;border-radius:4px}.current{background:#a3402d;color:#fff}.verse{padding:24px 7%;background:linear-gradient(105deg,#fffcf4,#fffefb);border-top:3px solid #31585b;line-height:2.05}.verse h2{font-size:25px}.verse p{font-size:19px}.verse em{font-style:normal;color:#a3402d}.dice{display:inline-block;font:36px/1 Georgia;vertical-align:middle;margin-right:10px;color:#a3402d}.on .dice{color:#fff}.deal{animation:deal .35s ease-out}@keyframes deal{from{transform:translateY(-8px);opacity:0}}textarea{width:100%;font:17px/1.8 Georgia,serif;padding:12px;color:inherit;background:#fffdf6}hr{border:0;border-top:1px solid #dad8ca;margin:20px 0}article{max-width:730px;margin:auto}article:focus{outline:none}@media(max-width:600px){body{font-size:17px}.grid{grid-template-columns:1fr;gap:8px}.grid button{min-height:0;padding:12px 15px}.grid small{margin-top:2px}section,details{padding:14px}header{gap:2px}header button{padding:5px}.hero small{letter-spacing:.04em}.hero.compact svg{height:120px}.verse p{font-size:17px}.go{flex-grow:1}h2{font-size:24px}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}.hero svg{display:none}.hero,.hero.compact{background:none;border-top:3px solid #1a454b;border-bottom:1px solid #aaa990;border-radius:0;padding:26px 0}.hero.compact{padding:14px 0}.hero div{position:static}.hero h1{letter-spacing:.12em}.deal button{border-top:3px solid #aa563c;min-height:145px}.grid button{line-height:1.65}.verse p{line-height:1.95}article{max-width:760px}@media(max-width:600px){.deal button{min-height:0}.hero{padding:16px 0}}
+html{-webkit-text-size-adjust:100%}body{margin:0}button,summary{touch-action:manipulation;white-space:normal;overflow-wrap:anywhere;min-height:44px;max-width:100%}
+nav{display:flex;flex-wrap:wrap;align-items:center}article,section,details,nav,.grid>*,.actions>*{min-width:0;overflow-wrap:anywhere}
+@media(max-width:600px){
+main{width:100%;padding:0 16px calc(34px + env(safe-area-inset-bottom))}
+header{padding:10px 0 6px;gap:6px}header strong{font-size:18px}nav{width:100%;justify-content:space-between;border-top:1px solid #d8d5c9}nav button{padding:4px 2px;font-size:14px}
+.hero,.hero.compact{margin:12px 0;padding:10px 0}.hero h1,.hero.compact h1{font-size:27px;letter-spacing:.06em}
+h2,.verse h2{font-size:22px;margin:12px 0}.grid button{font-size:18px}.grid{grid-template-columns:minmax(0,1fr)}.verse{padding:14px 12px}.verse p{font-size:17px;line-height:1.9}
+details details,details section{padding:10px 8px}details .verse{border-left:none;border-right:none;padding:10px 2px}.actions{gap:8px}.actions button{flex:1 1 auto}.actions .go{flex-basis:100%}
+footer{margin-top:20px}.chip{padding:3px 7px}.deal .grid{gap:10px}.deal button small{margin-left:0}.grid small{line-height:1.55}
+}
+@media(max-width:360px){main{padding-inline:12px}nav button{font-size:13px}.verse p{font-size:16px}}
+</style></head>
+<body><main><header><strong><span class="seal">旅</span>诗人的旅程</strong><nav id="nav"></nav></header><div id="stage"><section><h2>诗人的旅程</h2><p>如果一直停在这里，当前预览可能无法运行游戏。请用 Safari 或 Chrome 打开游戏的网址。短信里的文件预览可能只显示这一页。</p></section></div><footer><span id="save"></span><span>诗人的旅程　/　0.7.1　 <button onclick="resetGame()">重新开始</button></span><div style="flex-basis:100%;display:flex;gap:20px;flex-wrap:wrap"><a style="color:#17424a;padding:10px 0" href="personal-zh.html#poets-journey">← 梅阳生的主页</a><a style="color:#17424a;padding:10px 0" href="mailto:ymei3@student.gsu.edu?subject=%E8%AF%97%E4%BA%BA%E7%9A%84%E6%97%85%E7%A8%8B%200.7.1%20%C2%B7%20%E8%AF%95%E7%8E%A9%E5%8F%8D%E9%A6%88&amp;body=%E6%88%91%E6%9C%80%E6%83%B3%E7%95%99%E4%B8%8B%E7%9A%84%E4%B8%80%E5%8F%A5%E8%AF%97%E6%88%96%E4%B8%80%E6%AC%A1%E9%80%89%E6%8B%A9%E6%98%AF%E2%80%A6%0A%0A%E6%88%91%E7%8E%A9%E5%88%B0%E8%BF%99%E9%87%8C%E6%9C%89%E7%82%B9%E5%9B%B0%E6%83%91%E2%80%A6%0A%0A%E8%AE%BE%E5%A4%87%E5%92%8C%E6%B5%8F%E8%A7%88%E5%99%A8%EF%BC%88%E5%A6%82%E9%81%87%E5%88%B0%E6%98%BE%E7%A4%BA%E9%97%AE%E9%A2%98%EF%BC%89%E2%80%A6">给作者写试玩反馈 ↗</a></div></footer></main>
+<script>
+'use strict'
+const $=id=>document.getElementById(id), esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+function landscape(i=0,title='诗人的旅程',sub='第七版 · 0.7.1　·　山阴　密州　历城',compact=false){
+return '<div class="hero '+(compact?'compact':'')+'"><div><small>'+sub+'</small><h1>'+title+'</h1></div></div>'}
+const feelings=['怀念','欢喜','好奇','不舍','敬畏','自在'],times=['清晨','午间','黄昏','深夜'],styles=['白描','叙事','写给你','七言','托物','今昔对照','用典'],explain=['只写动作和细节。','把事情按先后讲出来。','把诗写给一个人。','正文六行，每行七字。不限平仄、押韵。','借一件东西写人。','把从前和现在放在一起。','借古人的事说眼前的事。']
+const items={}
+for(let line of `土堡|墙上还留着木梯的印子|一只麻雀从旧箭孔里飞出来|在土墙上挖过一个放灯的小洞|土堡残墙低过树|高墙小孔出飞禽|怀念敬畏
+雁群|前面一只忽然慢下来|雁群在天上换了个领头的|跟着雁群往南跑了半里|雁阵回身过远山|长空雁字忽分行|好奇不舍
+西北风|门闩自己动了两下|西北风把草吹向同一边|迎着西北风试着张开过双臂|西北风来门自开|满坡衰草向南低|自在敬畏
+小窗|窗纸上有一枚小小的指印|窗上的影子换了一家人|踮起脚才够得着窗台|小窗纸薄透疏枝|窗前人影隔轻纱|怀念不舍
+城楼|最高一级台阶磨成了斜坡|城楼的梯子被人扛了下来|在城楼上辨认过自己的家|城楼一角出云间|高楼梯石半边斜|好奇敬畏
+猎鹰|脚环上还连着一截细绳|猎鹰把自己的影子甩在地上|试过用两只手比出鹰的样子|猎鹰敛翅下平原|鹰影斜穿百亩田|自在敬畏
+泉眼|一粒沙上来又落下|泉水从石缝里不停地冒出来|蹲在泉边等过一粒沙再浮起来|石罅清泉翻细沙|泉边白石露圆肩|好奇自在
+芦苇|最细的那根也有影子|芦苇弯下去，露出一只小船|用芦苇做过一支不响的笛子|一汀芦苇半低头|芦花深处有归舟|自在怀念
+石桥|栏杆上少了一头石狮|石桥下又有人在喊自己的名字|隔着桥洞听过自己的回声|石桥两岸各人家|桥阴水响有人呼|欢喜好奇
+旧皮鞋|左脚的鞋带比右脚短|鞋底又带回了一点外地的土|拖着大人的鞋走遍了院子|旧履双双门外斜|鞋底新泥尚未干|怀念不舍
+家书|折痕正穿过一个家字|家书翻过来，背面也写满了|替人念过同一封信三遍|家书反复折成方|一纸家书两面行|怀念不舍
+针线盒|盒底一粒纽扣滚来滚去|针线盒里又多了一团拆下的线|替母亲把长线绕在两手之间|针线匣中藏旧扣|针尖一点引长丝|怀念欢喜
+马车|车轮上缠着几根青草|马车转弯，车里的人都歪向一边|坐在车尾数过路上的石头|马车辘辘转山腰|车轮带草过前村|好奇不舍
+白鹅|左脚悬了半天才落下|白鹅领着一群孩子过路|被一只鹅追得丢了鞋|白鹅试水一只足|白鹅先过小儿随|欢喜自在
+河水|水底两块石头像在动|河水把两岸的灯摇到了一起|在水里捞过自己的倒影|河水微摇岸上灯|一河碎影逐波移|自在敬畏
+草帽|帽檐有一小块补得很密|一顶草帽顺着水沟漂远了|在草帽里养过三天的蚕|草帽低垂遮半面|一顶轻笠逐水流|自在欢喜
+木船|船舷上有一排量水的刻痕|木船靠岸时轻轻碰了一下石头|趴在船头找过水下的路|木船斜系老槐根|岸石轻敲渡口船|好奇不舍
+油灯|灯芯弯得像一枚鱼钩|有人把油灯挪到两个人中间|把手影投在墙上逗人笑|油灯一豆照空房|灯移两影忽相邻|怀念不舍
+地图|两座城隔着一道折痕|地图在桌上慢慢卷回去了|拿指头在地图上走了一夜|图上关山一指宽|纸背高低见旧痕|好奇敬畏
+行囊|带子上打了两个不同的结|行囊解开，露出一双新鞋|趁人不注意往行囊里塞过梨|行囊解处见新鞋|包袱重重系两端|不舍好奇
+茶碗|缺口被细细地磨平了|茶碗转了半圈，缺口朝里|学着大人吹散过碗里的茶叶|茶碗沿边缺一弯|浮茶一叶转杯中|自在欢喜
+铜镜|背面的花已经摸平了|铜镜照见了门外经过的人|举着镜子把光送进隔壁的屋子|铜镜背花磨欲平|镜中忽过路行人|怀念好奇
+红纸|一面红，一面白|红纸贴上门，门也显得新了|剪过一对手拉手的小人|红纸新裁贴旧门|窗花剪出两相携|欢喜不舍
+木尺|第三寸那里有一颗钉眼|木尺从桌边滑下来，响了两声|偷偷量过自己一夜长了多少|木尺横陈三寸痕|一声尺落又一声|好奇怀念
+布鞋|鞋头绣着两只朝向不同的鸟|布鞋排在门口，最小的一双朝外|穿着新鞋绕开过每一处泥地|布鞋头上绣双禽|门前小履独朝南|欢喜怀念
+老榆树|树皮裹住了半颗铁钉|老榆树落下一把空壳的榆钱|靠着树干量过自己的个头|老榆吞尽旧时钉|榆钱落满小儿衣|怀念敬畏
+风筝|一截断线绕在竹骨上|风筝低下来，又被一阵风托起|跑过两道田埂去追一根线|断线风筝挂树梢|纸鸢忽起越高墙|自在欢喜
+石子|中间一条白纹绕了整整一圈|一粒石子在水面上跳了三次|揣着一块石头走过整个夏天|一枚白石带青纹|小石凌波三点开|好奇自在
+无鞍马|背上有一块毛倒着长|无鞍的马把头伸过了矮墙|隔着墙喂过一匹马半个苹果|无鞍瘦马探墙头|马背微微见逆毛|自在敬畏
+孤雁|翅尖有一根羽毛翘着|孤雁飞回来，又绕了一圈|停下脚听过一只雁的叫声|孤雁低飞绕水滨|雁声一去复回旋|不舍敬畏
+旧梳子|缺了两齿，断处已经磨圆|梳子从抽屉深处滑到手边|替人从梳齿间拣出过一根白发|旧梳缺齿尚光圆|一根白发绕梳头|怀念不舍
+断剑|剑身只剩下一个字|断剑出鞘，声音很短|用一根树枝比过剑的长短|断剑残留一个名|匣中短铁有余声|敬畏好奇
+闻鸡起舞|祖逖已经系好了衣带|鸡叫头一遍，祖逖就起身练剑|学祖逖，天没亮就爬起来过|祖逖闻鸡起舞时|一声鸡唱有人起|敬畏自在
+莼鲈之思|张翰记得家乡的鱼味|秋风一起，张翰就想回吴中|和张翰一样，想起过家乡的菜|张翰秋风忆故乡|莼羹鲈脍动归心|怀念不舍
+刻舟求剑|船舷上的刻痕还很新|船走远了，找剑的人还指着那道刻痕|在船上想过那把落水的剑|刻舟人指旧刀痕|舟行剑落水无痕|好奇不舍
+庄周梦蝶|庄周醒了，手还停在半空|庄周从梦里醒来，蝴蝶不知去向|做过一个醒来还会飞的梦|庄周梦觉蝶无踪|一双蝶翅入人眠|自在欢喜
+高山流水|子期听出了琴里的山|伯牙一抬手，子期便听见了流水|想过子期听见的那座山|伯牙弦上起高山|子期听出水中声|怀念欢喜
+愚公移山|愚公肩上还有一层土|愚公挑走了今天的第一担土|试着搬过一块比自己还大的石头|愚公担土出门来|一担黄泥山脚轻|敬畏好奇`.split('\n')){let [n,d,m,r,a,b,t]=line.split('|');items[n]={n,d,m,r,a,b,t}}
+const list=Object.keys(items),lore=list.slice(-6),group=i=>list.slice(i*3,i*3+3)
+
+const cities=['山阴','密州','历城'],poets=['元好问','苏轼','辛弃疾'],places=['村子北边有一座土堡。秋天，你常能看见成群的雁从头顶经过。','从家里推开窗就能看到城楼。有时有人带着猎鹰从城下经过。','你住在泉水边。过了石桥是成片的芦苇，孩子们常去那里找船。']
+const childhood=[
+['等父亲回家','父亲常年赶车在外。母亲缝衣时，你坐在门槛上听车铃。那天铃声停在门前，你跑过院子，留下一串泥脚印。父亲下车问你，怎么没穿鞋就跑出来了。','你先想到什么？','欢喜','不舍'],
+['河边放鹅','你每天赶鹅去河边。有一回，船夫让你上船。竹篙一撑，你家的屋脊就矮了下去。白鹅在后面追了好远。上岸时，你捡了一根鹅毛。','回到岸上，你还在想什么？','自在','好奇'],
+['在客栈帮忙','有个客人住了整整一个冬天，常拿地图给你讲故事。开春那天，你替他卷好铺盖。他把铜钱一枚枚数好，压在房牌下，把地图留给了你。','他走后，你拿着地图坐了一会儿。','好奇','不舍'],
+['跟家人做新衣','姐姐出嫁前，你用花剪替她剪线头。她刚扣好衣扣，就从袖子里摸出一颗喜糖给你。她穿着新鞋在屋里走了一圈，问你还认不认得她。后来你们都笑了。','许多年后想起那天，你有什么感受？','怀念','欢喜'],
+['在村外玩','你沿着田埂追风筝，爬上树杈去解断线。抬头一看，远处有一匹没上鞍的马，正沿着平日走的小路跑。你头一次发现路有那么长。','你在树上坐到吃晚饭才下来。','敬畏','自在']]
+const events=[
+['河滩上的雁','一群雁已经飞远，剩下一只还在河滩上盘旋。有人说，它刚才一直跟着另一只雁。','元好问也停了下来。他问你，刚才那只雁往回飞的时候，你在看什么？','那一圈是它自己要绕的。你愿意和我各写一首，读给河边这位撑船人听吗？','孤雁','不舍','敬畏','撑船人'],
+['搬家的人','巷子里有人在搬家。一个小女孩跑回空屋，从窗台上拿走一把缺齿的梳子。','苏轼帮忙抬完最后一张桌子，问你，要是你搬家，最后会回来拿什么？','小姑娘问我要写什么。我说各写一首给她听，让她自己挑。你也来吗？','旧梳子','怀念','欢喜','搬家的女孩'],
+['桥边的铁匠','铁匠在石桥边收旧铁。一个老人拿来一把断剑，又把它收回鞘里，说今天先不卖了。','辛弃疾坐在一旁。他问你，那人为什么舍不得卖？','我想把今天的事写给铁匠听。他说他也想听听你怎么说。咱们各写一首吧。','断剑','好奇','不舍','铁匠']]
+const asks=['想起一个已经不在身边的人','有一件事，想马上讲给别人听','很想知道后来怎么样了','愿意再多留一会儿','觉得眼前的事比自己想的大得多','没人催我，可以慢慢看']
+const voices=[
+['雁过以后','河滩空了一会儿','挑水的人又走回来','他把扁担横在肩上','我才看清','两只桶都没有装水','他只是想再听一声'],
+['搬家','桌子出了门，凳子也出了门','孩子在空屋里说了声再见','四面墙一同回答她','她笑起来','又说了一遍'],
+['铁匠','老人走后，铁匠摊开手','掌心生着一层薄锈','他在围裙上擦了两下','把那把没有买下的剑','又磨了一遍']]
+const classic=['江城子·乙卯正月二十日夜记梦','十年生死两茫茫。不思量，自难忘。','千里孤坟，无处话凄凉。','纵使相逢应不识，尘满面，鬓如霜。','','夜来幽梦忽还乡。小轩窗，正梳妆。','相顾无言，惟有泪千行。','料得年年肠断处，明月夜，短松冈。']
+const echoes={}
+for(const row of `土堡|小时候放灯的那个洞/如今伸手就摸得到|土一捏就碎了/这一小把土/在这里挡了多少年的风
+雁群|最后一只也过去了/我的手还搭在眉上|我数到第九只/头一只是不是/已经换过了
+西北风|我向前倒去/有一双大手/恰好接住我|风把一条河/吹出了田地的形状
+小窗|从前我踮起脚/也只能看见/她梳头的两只手|再走几步/就看不见那扇窗了/我在这几步里走了很久
+城楼|如果再高一层/会不会看见/从前那座城|我走完这么多级台阶/才和一只停在檐角的鸟/站得一样高
+猎鹰|一松手/我的肩膀也跟着/轻了许多|我在地上追了半天/没能踩住它的影子
+泉眼|我把那粒沙记得很牢/一眨眼/又认不出了|不往下游去也好/我陪它/从头来过
+芦苇|躺下来才发现/天这么宽/用一根苇管看也看不完|那一声没吹响的笛子/在许多年后/忽然有了声音
+石桥|我问桥那边的人听见没有/桥底下先有人/说了两遍有|我走到桥下去找/刚才替我答话的人
+旧皮鞋|我把脚伸进去/头一回走到院门口/它也没掉下来|我把打好的结解开/还有一只鞋/可以慢慢系
+家书|你问今年雪大不大/我把一个大字涂掉/写了个小|最后一行只剩一个字/我把它拆开来念/还可以多听一会儿
+针线盒|她总把线头含在嘴里/也把一句话/含了好多年|终于穿进去了/我举着那根针/领着一条长线满屋跑
+马车|我爬到车尾/想弄明白/那两条车辙是怎么合到一起的|车夫说坐稳/我只好把挥了一半的手/收回来
+白鹅|我说都是白的/孩子捧起一只鹅的脸/你看，它是黄的|我把看鹅的差事/交给了最后那只鹅
+河水|我也卷起裤脚/把一天/往下游放|在水边站久了/连脚下的地/也开始动身
+草帽|我把帽子盖在脸上/草叶的缝隙/够我看一下午|隔着帽檐数一数/今天有好多个太阳
+木船|到了水中央/我才想起问船夫/水底有没有路|船已经解了缆/岸上那人还在/慢慢收绳
+油灯|从前两个人读一本书/她翻页以前/总要先看我一眼|还有一点油/够陪我坐到/你走出这条街
+地图|把纸摊平/两座城之间/竟多出一段没有去过的路|我用指甲在纸上划过/这道细线/走掉了他大半辈子
+行囊|我解开第一道结/第二道/是谁打的|我又添了一只梨/把他压低的肩/往我这边拉了拉
+茶碗|最上面一片茶叶也沉了/我还没有/非去不可的地方|吹了半天/碗里两片叶子/又碰头了
+铜镜|我抬起手/恰好遮住了/我越来越像她的地方|我往后退了一步/镜子里/怎么又多出一间房
+红纸|剪刀打开/两个手拉手的小人/一下子站满了桌子|剪到最后/我给两个人的手/多留了一点纸
+木尺|睡过这一夜/我究竟长高了没有/尺子说不出话|墙上最高的那道横线/是他抱起我/让我自己画的
+布鞋|从门口到井台/每一块干地/我都踩了一遍|鞋尖朝外/她每回替我摆好/都像在催我出门
+老榆树|上次量身高的横道/已经有一半/长进了树里|铁钉一点一点不见了/一棵树用了二十年/把它握在手心
+风筝|我把两手摊开/还在往上走的/是我自己|树梢有人喊慢点/我跑得更快了
+石子|绕过背面/那条白线/会不会回到我的手指下|我把它从左边口袋/换到右边/陪我再走一段
+无鞍马|要是门再矮一点/我也可以/这样出门|我把手放在它的鼻孔前/一整片草地/朝我呼过来
+孤雁|它又多绕了一圈/我也就有了理由/再站一会儿|那么大一片天/它一声一声/问了个遍
+旧梳子|她梳完了头/还要在我头上/轻轻走两下|抽屉已经空了/我又伸手进去/摸了摸四个角
+断剑|铁匠捧着它/像捧着一件/比铁重得多的东西|断掉的那一截/现在还留在/谁的故事里
+闻鸡起舞|一村人都还在梦里/只有那一点铁光/先醒了|我也推开门/地上这么大一块空处/正好够我转身
+莼鲈之思|汤还没端上来/他先认出了/厨房里的声音|最后一筷子/我连同一根细刺/挑了许久
+刻舟求剑|若把船划回去/那一道刻痕/还认不认得这片水|我摸着那道刻痕/没有劝他/把刀收起来
+庄周梦蝶|醒也好/睡也好/窗子一直开着|我伸手去接/两只手/都扑了个空
+高山流水|那人走后/他还把最好的位置/空给山听|这一次还没有弹完/对面的人/已经笑了
+愚公移山|他走过的路/比他要搬的山/还高|等他回来/我想问问第一担土/放在了哪里`.split('\n')){
+let [x,a,b]=row.split('|'),pairs=items[x].t.match(/../g)
+echoes[x]={[pairs[0]]:a.split('/'),[pairs[1]]:b.split('/')}}
+const rivals=[
+[['渡口以南','日头落下去，雁群也落下去','土堡上只剩一个孩子','两手还平伸着','','母亲在底下喊他吃饭','他应了一声','又往南挪了两步'],['开门','天亮时，西北风把两扇门','一齐推到墙上','院子突然大了','','雁群从头顶压过来','一排接一排','门环在墙上响了好久'],['旧址','夜里我带人去找那座土堡','走错一次，又走错一次','直到一只孤雁叫起来','','同路的老人说，到了','从前我们站岗','回声也是从那边来']],
+[['从前的窗','小窗比记忆里低了一截','我弯腰进去','一把梳子横在那里','','从前你坐在这里','梳着头，叫我蹲下','再低一点，挡着我了'],['午饭','正午上城楼去吃一只饼','鹰从我手边掠过去','我赶紧掰下一半','','它已经很远了','我坐下来','两只手轮流吃'],['城楼上','天一亮，我就上了城楼','你说过从最高的地方','能看见你的小窗','','一扇一扇推开的','都是一样大小的早晨','你在哪一扇后面']],
+[['试剑','清早，老人把断剑搁在桥上','剑尖离石缝还有两寸','他挪了挪剑柄','','我跟着挪了挪脚','想看清那两寸空处','他预备拿什么补上'],['枕头','中午在泉边睡了一觉','醒来耳朵里还在响','以为是水','','翻过身去','枕头底下，一截芦苇','替我吹了半天'],['过桥','夜里走上石桥','我把那把断剑换到左手','','从前走到桥心','总有人从右边赶上来','一把搭住我的肩膀']]]
+const specialRivals=[['回飞','天快黑了','孤雁还在河滩上绕圈','一圈比一圈低','','土堡上换了看守','新来的人不知缘故','也跟着前一个人','把声音放低'],classic,['两件事','少年时读祖逖的故事','鸡一叫便推门出去','把满院的霜踩碎','','如今也醒得很早','听见灶下有人刮鱼鳞','忽然明白张翰','为什么要在秋天回家']]
+
+const tone=[
+['那一年也有这样的天色','我还记得，当时有个人','替我把袖口翻好'],
+['我一路小跑回家','进门才发现','笑得连话也说不清了'],
+['我跟过去，想再看一眼','到了路的尽头','才知道还有一条小路'],
+['送行的人已经走了','我留在原地','又把鞋带系了一遍'],
+['人群静下来','我也摘下帽子','捧在手里，站了很久'],
+['还有几件事等着我','我挑了一块平整的石头','坐到它也暖了']]
+const alt=[
+['有句话当年没听清','这些年，在许多地方','我都偏过头去听'],
+['回来时我故意走了远路','多经过几户人家','好把这件事多讲几回'],
+['我把手放在眼睛上方','再往远一点看','那边的人也在这样看我'],
+['我已找不到借口','只好把走过的路','慢慢地再走一遍'],
+['我把本来要说的话咽下去','让四周的声音','从我站的地方接着往下走'],
+['没有人知道我在这里','我试着叫了一声自己的名字','也没有答应']]
+const toYou=[['你那边也这样吗','这几个字写下来','倒像是你在问我'],['要是你也在就好了','这一次，轮到我','先把你逗笑'],['你从前说的那个地方','再走多远','就能看见'],['你只管慢慢走','我答应过不再送你','没说过要先回头'],['你曾说，到了这里就会明白','今天我站在你站过的地方','连呼吸都放轻了'],['等你有空也来坐坐','不必带酒','我们各自发一会儿呆']]
+const timeLine=['天才亮，鸡叫声隔着几户人家','正午，送饭的人沿墙根走','日头落到屋脊以下','夜深了，隔壁的水壶还在响'],sevenTime=['晓色初分远近村','日上中天树影圆','斜阳一半落人家','夜静千门一盏灯'],sevenEnd=['犹记当年并坐人','归来笑与小儿言','欲问前山更有山','临行又绕故园东','到此方知天地宽','坐看浮云任去留'],sevenAlt=['隔年犹听旧人声','一路逢人说此欢','更向桥头问去程','系罢征鞍又解鞍','无言独立万山中','闲来一枕卧松阴']
+const keeps=[]
+for(let row of `面板|板的一端垫着半块砖|母亲把面团翻了个身|站在矮凳上学过擀面|案上新揉一团雪|木板轻摇凳脚斜
+笼屉|竹篾上有两处打了结|蒸汽揭开了半幅门帘|守着笼屉等过第一锅馒头|蒸笼初揭满堂白|白气先从竹缝来
+围裙|口袋里还留着半把面粉|她在围裙上擦了两次手|躲在围裙后面看过生人|围裙解下挂墙边|一拍衣襟白满身
+墨砚|底下垫着一张废纸|一滴水落进昨天的墨里|磨过一碗太淡的墨|砚池一滴浸残墨|纸上浓淡各不同
+秃笔|笔尖分成了两股|一撇写出了两条路|用写秃的笔画过胡子|一枝秃笔分双股|横竖随心画满窗
+镇纸|背面刻着一个小名|纸角从石头底下挣了出来|拿镇纸压过一只纸船|一方青石压书角|风来纸尾自翻飞
+线轴|槽里藏着一小段蓝线|线轴滚到床底才停|趴在地上找过线头|一枚线轴滚床前|蓝线牵回半屋尘
+顶针|一圈小坑都磨亮了|祖母把顶针套在我拇指上|拿顶针当过戒指|灯前指上银环小|指上深痕绕一周
+碎布|两块花纹恰好拼在一起|她把剩下的布缝成一只鸟|给布鸟缝过一双眼睛|裁余碎布叠成山|小鸟新缝两翅齐
+门槛|中间磨出一道浅沟|门槛上多坐了一个人|跨不过门槛就坐在上面|旧门槛上坐双人|日影初移过短门
+车铃|最后一响总是轻些|车铃停了，狗还朝巷口跑|听车铃猜过谁先到家|车铃一路过村西|铃声断处是家门
+泥脚印|左边那只少了半个脚跟|一双大脚印追上了小的|踩着父亲的脚印往回走|泥中大小两行足|赤脚归来泥满阶
+鹅毛|根部还蘸着水|一根鹅毛从掌心飞走了|用鹅毛挠过自己的脚心|鹅毛一片过船头|白羽沾波不肯沉
+竹篙|握手的地方颜色最浅|竹篙抵住岸，岸退了半步|抱过一根比自己高三倍的竹篙|竹篙入水探深浅|轻舟离岸半篙长
+屋脊|瓦缝里长出一棵草|自家的屋脊低到了水面|在河上认过自家的屋顶|屋脊低低出树间|半村倒影入清波
+房牌|边角被摸得发亮|他把房牌翻过来扣在桌上|给每间空屋排过号|客去房牌挂旧钩|一声轻响客辞行
+铺盖|被角缝着客人的姓|被子一卷，床就宽了|钻进晒热的铺盖里躲过猫|客床被卷留余暖|小被收来尚有温
+铜钱|孔里塞着一点棉絮|最后一枚钱在桌上转了很久|把铜钱一枚枚立起来|铜钱落案转无休|数到灯残少一文
+喜糖|纸上粘了一小块糖|姐姐偷偷往我袖里又塞了一颗糖|把最后一颗糖藏到第二天|袖中藏得喜糖归|半颗甜留到翌朝
+衣扣|最上面那颗比别的大|她扣错一颗，又从头扣起|把衣扣缝在了反面|新衣错扣须重系|小扣穿来又解开
+花剪|两柄上各缠着一圈线|剪刀沿着粉线走到桌边|替姐姐扶过一块滑下去的布|花剪沿纹裁细布|剪下双花大小同
+树杈|分叉处有个放脚的窝|我踩过的树杈又弹了起来|在树杈上坐到有人喊我吃饭|枝头坐看晚炊烟|树杈轻摇落叶稀
+断线|最末一截还系在指头上|断线落在草里，一时找不到了|把断线接了又接|断线随风去不回|绕指犹余一寸丝
+田埂|窄得只容一只脚|田埂把两个人排成了一前一后|闭着眼走过一段田埂|田埂弯弯接远村|脚下窄路似长绳
+借来的书|书角有个用指甲掐的印子|我拿袖口擦掉了写在书上的名字|在还书前抄过喜欢的一页|借书将还重读遍|一页抄来藏枕边
+弹弓|皮筋换过好几次|我把弹弓从肩上放了下来|瞄着一只鸟等它先飞走|枝头雀起弓犹满|放下弹弓听鸟鸣
+小板凳|一条腿底下钉了层皮|我把板凳搬到大人中间|坐在板凳上听邻居讲过半夜的话|矮凳移来听夜话|一人添坐一人挪
+菜籽|纸包上画着一片叶子|我留了半包菜籽给明年|每天挖开土看种子发芽没有|半包菜籽留来岁|嫩叶初开土尚松`.split('\n')){
+ const [n,d,m,r,a,b]=row.split('|')
+ keeps.push(n);items[n]={n,d,m,r,a,b};echoes[n]={怀念:['小时候，我'+r,'那天的事','我只记得这一段']}}
+const households=[['家里蒸馒头卖','每天第一锅出笼，你负责把门板卸下来。个头还小的时候，只能扶着门板等人来接。'],['家里替人写信','来人说一句，家里人写一句。碰上不知怎么开头的人，你就多磨一会儿墨。'],['家里接针线活','邻居把要改的衣裳送来。祖母不用量也知道，哪家的孩子又长高了。']]
+const fromHome=()=>keeps.slice(g.family*3,g.family*3+3),fromChild=()=>keeps.slice(9+g.kid*3,12+g.kid*3)
+function chooseFamily(j){g.family=j;g.picks=[];phase('house')}
+const startWords=['从前','那时候','有一年','小时候']
+function poem(a,variant=false){
+let [x,y,t,f,s]=a,A=items[x],B=items[y],i=times.indexOf(t),j=feelings.indexOf(f),k=styles.indexOf(s),T=timeLine[i],end=variant?(echoes[x][f]||echoes[y][f]?alt[j]:tone[j]):(echoes[x][f]||echoes[y][f]||alt[j]),title=x+'与'+y
+let v
+switch(k){
+case 0:v=[x,T,A.m,A.d,'',B.m,...end];break
+case 1:v=[t+'记事',T,'有人问我，小时候做过什么','我说，我'+A.r,'说到这里，停了一下','',B.m,'那人顺着我的目光看过去',A.m,'',...end];break
+case 2:v=['给你写'+x,t+'，我想告诉你一件小事',A.m,A.d,'','你还记得吗','我曾'+B.r,'',...(variant?toYou[j]:end)];break
+case 3:v=[t+'所见',sevenTime[i],A.a,B.b,(variant?sevenAlt:sevenEnd)[j]];break
+case 4:v=['借'+x+'说一件事',T,A.m,A.d,'','要是它也记得','我曾'+B.r,'它会不会替我说一句','',...(variant?toYou[j]:end)];break
+case 5:v=['再看'+x,'那年我'+A.r,'如今又是'+t,A.m,'',B.m,'我在心里把这两件事','隔了许多年，放在一起','',...end];break
+default:v=[title,T,lore.includes(x)?A.m:'我想起祖逖闻鸡起舞的清晨',lore.includes(x)?A.d:A.m,'',B.m,B.d,'',...end]}
+return v}
+const labels=['主要意象','次要意象','主题','情感','手法','美学'],tips=['先选你最想写的事物。它会决定这首诗从哪里开始。','再选一样东西，和刚才的放在一起。','把两样东西放在一起，你想写一件什么事？','你看着这两样东西，有什么感受？可以从全部感受里选。','你打算怎样写？','最后，选一种看待这件事的方式。']
+const key='poetsJourney071',empty=()=>({g:null,book:[],cards:[]})
+let db=empty(),local=true,view='',g
+try{db=JSON.parse(localStorage.getItem(key))||empty()}catch(e){local=false}
+g=db.g
+const B=(text,action,cls='',disabled=false)=>'<button class="'+cls+'" onclick="'+action+'" '+(disabled?'disabled':'')+'>'+text+'</button>',go=(t,a,d=false)=>B(t,a,'go',d),chip=(t,c='')=>'<span class="chip '+c+'">'+t+'</span>',chips=a=>a.map(t=>chip(t)).join(''),unique=a=>[...new Set(a)],sample=(a,n)=>{let q=unique(a),out=[];while(q.length&&out.length<n)out.push(q.splice(Math.floor(Math.random()*q.length),1)[0]);return out},cards=(a,fn)=>'<div class="grid">'+a.map(fn).join('')+'</div>',btn=(t,d,a,on=false)=>B(t+'<small>'+d+'</small>',a,on?'on':''),det=(t,d,open=false)=>'<details '+(open?'open':'')+'><summary>'+t+'</summary>'+d+'</details>',actions=(...a)=>'<div class="actions">'+a.join('')+'</div>',section=s=>'<section>'+s+'</section>',note=s=>'<aside>'+s+'</aside>',p=s=>'<p>'+s+'</p>',head=s=>'<h2>'+s+'</h2>',small=s=>'<small>'+s+'</small>'
+function save(){db.g=g;try{localStorage.setItem(key,JSON.stringify(db))}catch(e){local=false}$('save').textContent=local?'已保存在此浏览器':'无法在浏览器保存，请导出诗集'}
+function phase(v){g.phase=v;view='';draw()}
+function overlay(v){view=view===v?'':v;draw()}
+function resetGame(){if(!g||confirm('结束这次旅程？诗集和已获得的人物卡会保留。')){g=null;view='';draw()}}
+function start(i){g={themes:["离别","等待"],eyes:["现实主义","浪漫主义","极简主义"],home:i,c:i,history:[],familiar:[],learned:[],known:[],bag:[],picks:[],meet:[],decisions:[],styles:[],phase:'home'};draw()}
+function toggle(x){let a=g.picks;if(a.includes(x))a.splice(a.indexOf(x),1);else if(a.length<2)a.push(x);draw(false)}
+function pickTwo(pool,next,txt){return p(txt)+cards(pool,x=>btn((g.picks.includes(x)?'✓ ':'')+x,items[x].d,"toggle('"+x+"')",g.picks.includes(x)))+actions(B('上一步','backBio()'),go('选好了，继续','commitBio(\''+next+'\')',g.picks.length!==2))+small('已选 '+g.picks.length+' / 2　再次点击可以取消。')}
+function commitBio(next){g.bag.push(...g.picks);g.picks=[];if(next==='bio')g.initial=[...g.bag];phase(next)}
+function backBio(){let seq=['home','house','child','memory','feel','personal','bio'],i=seq.indexOf(g.phase);g.picks=[];if(i<=5){g.first=null;g.familiar=[];g.learned=[]}if(!i){g=null;draw();return}if([2,4,6].includes(i))g.picks=g.bag.splice(-2);phase(seq[i-1])}
+function chooseKid(i){g.kid=i;g.picks=[];phase('memory')}
+function emotion(f){if(g.familiar.includes(f))g.learned=unique([...g.learned,f]);else g.familiar.push(f)}
+function childFeeling(f){g.first=f;g.familiar=[f];g.learned=[];phase('personal')}
+function feelingsPick(action,recommended){return cards([...recommended,...feelings.filter(f=>!recommended.includes(f))],f=>btn(f,asks[feelings.indexOf(f)],action+"('"+f+"')"))}
+function bio(){return section(head(cities[g.home]+' · '+households[g.family][0])+p(households[g.family][1])+chips(g.initial.slice(0,2))+head(childhood[g.kid][0])+p(childhood[g.kid][1])+p('你记住了'+(g.initial||g.bag).slice(2,4).join('和')+'。回想那一天，你感到'+g.first+'。')+p('少年时，我'+g.initial.slice(4).map(x=>items[x].r).join('，也曾')+'。')+small('随身携带的六个意象')+'<br>'+chips(g.bag)+p('这些事物会跟你一起旅行。在一座城里，你还可以使用当地的意象。'))}
+function birth(){let i=g.home,k=childhood[g.kid];switch(g.phase){
+case 'home':return head(cities[i]+' · 你家靠什么谋生？')+p('你会从家里、童年和少年时各记住两样东西。')+cards(households,(a,j)=>btn(a[0],a[1],'chooseFamily('+j+')'))+B('重选故乡','backBio()')
+case 'house':return head(households[g.family][0])+p(households[g.family][1])+pickTwo(fromHome(),'child','每天帮忙时，你最熟悉哪两样东西？')
+case 'child':return head('你有过怎样的童年？')+p('选择一段经历，再决定自己记住了什么。')+cards(childhood,(a,j)=>btn(a[0],a[1],'chooseKid('+j+')'))+B('上一步','backBio()')
+case 'memory':return head(k[0])+p(k[1])+pickTwo(fromChild(),'feel','这件事里，哪两样东西让你印象最深？')
+case 'feel':return head(k[2])+p(k[1])+p('选一种你记得最清楚的感受。以后写诗时，其他感受也都可以选。')+feelingsPick('childFeeling',k.slice(3))+B('上一步','backBio()')
+case 'personal':return head('十五岁以前，哪两件事你还记得？')+p('选两段你自己的经历。')+cards(keeps.slice(24),x=>btn((g.picks.includes(x)?'✓ ':'')+'我'+items[x].r,'记住「'+x+'」',"toggle('"+x+"')",g.picks.includes(x)))+actions(B('上一步','backBio()'),go('选好了，继续',"commitBio('bio')",g.picks.length!==2))+small('已选 '+g.picks.length+' / 2')
+case 'bio':return head('你已经十五岁了')+bio()+note('每年写一首诗。五年以后，你会和过去的自己比一次。第一年，先去见见'+poets[i]+'。')+actions(B('上一步','backBio()'),go('出门走走','arrive('+i+')'))}}
+
+const where=()=>cities[g.c],who=()=>poets[g.c],ev=()=>g.story?events[g.c].map((x,i)=>i===4?g.story[2]:i===7?g.story[3]:x):events[g.c],recent=()=>g.history.filter(h=>h.c===g.c&&h.mode!=='alone').at(-1),age=()=>15+g.history.length
+const seasons=['春','夏','秋','冬']
+const towns=[
+['雪水沿着车辙流进城。路口卖树苗的人把根上的湿土捏紧，拿一根麻绳把十几株细树拴成一捆。有人问哪棵先发芽，他解开绳子，叫那人自己看。','土堡前面搭起了凉棚。打尖的车夫都把饭端到外面，蹲在墙根。太阳一点点转过去，一排人也跟着挪了好几回，给最后来的那位留了一条窄窄的阴凉。','西北风把集市吹得短了一截。往常摆到路中央的摊子如今都靠着墙。几辆空车停在城外，车把朝南，一行雁从车把的方向飞过去。','沿街的井台结了冰。挑水的人带着一小袋炉灰，走到滑的地方就撒一把。你沿着这条灰扑扑的路走，最后来到一家刚开门的面铺。'],
+['卖炊饼的正往回收板凳。沿街四家铺子，三家已上了门板。你以为来晚了，转过街角才看见，卖布的、补锅的、挑着两筐梨的，全挤在河边。桥修好了，集也跟着搬了过去。','城门底下挤满了躲雨的人。一个卖伞的站在檐外，挨个问要不要伞。他把最后一把卖出去，才钻进人群，低着头拧衣角上的水。','城楼下晒着刚收的豆子，走路的人把脚步放轻了。孩子拿树枝在豆子中间划出一条路，通到巷口卖热汤的摊子前。','街上有几家卖炭的，门口的雪比别处先化。两个人抬着一扇刚卸下来的门迎面走来。门上的红纸还在，风一吹，贴着前面那个人的后背。'],
+['泉水漫过石阶，洗菜的人把篮子往上提了一级。街边刚支起茶摊，老客人没等招呼，先从门后搬出几张凳子，在树底下摆成半圈。','沿着水渠走，两边都是卖瓜的。掌柜在瓜皮上写了各家的姓，让水替他冰着。一个孩子蹲在下游，专等哪个瓜挣脱了绳子。','芦花落进新漆的木门里。木匠拿镊子一根根去拣。桥上马蹄声一响，他就把装漆的小碟子盖上，等路上的尘土过去。','泉眼旁还冒着白气。城里几家染坊暂时歇了工，门口的长竿上只晾着一双手套。铁匠铺的火刚生起来，门外已经有人等着补锅。']]
+const roads={
+'01':[
+['半路换车','车轴裂了。车夫让大家把自己的东西搬到另一辆车上。最后只剩一件包袱，谁也不肯认。一个孩子解开系带，从里面取出一只还温着的茶碗。','帮孩子把碗端过去','茶碗','把包袱重新系好','行囊','换车时，有人把热茶捧了一路'],
+['风里的信','路边的树上挂着半封信。纸背贴着树皮，写字的那一面朝着来路。有人在树根压了几颗石头，恰好能垫脚。','踮脚读信','家书','把垫脚的石头摆稳','石子','赶路的人给后来的人垫高了一步']],
+'02':[
+['走散的马','一匹没上鞍的马一直跟着你。经过岔口，它忽然停住。你也停下来。过了一会儿，远处的车轮声近了，车上有人朝它招手。','留下来等马认出主人','无鞍马','去问车上人走哪条路','马车','一匹马替我等来了问路的人'],
+['树下量身','一户人家在拆秋千。小孩把绳子贴在树干上，坚持让大人把当年量身高的那一截剪给他。','帮他把绳子拉直','木尺','找一找旧刻痕','老榆树','孩子把这几年卷起来，放进口袋']],
+'12':[
+['等船','船夫说还差一个人。他把缆绳套回桩上，走进岸边的芦苇。等他再出来时，身后摇摇摆摆地跟着一只白鹅。','给鹅让一个位子','白鹅','帮忙解缆','木船','最后一位渡客，自己会游水'],
+['画错的路','茶棚里有人在地图上画了一条近路。你走过去才发现，路在河边断了。对岸也站着一个摊开地图的人。','朝对岸喊一声','河水','在图上补一道河','地图','河把两张相同的地图分开了']]}
+const visits=[
+[['船上的空位','撑船人把一顶草帽扣在船头，说是给老主顾占个座。等船过了河，他又把帽子扣回自己头上。','草帽','撑船人','那一顶帽子过了两回河'],['过秤','卖粮人称完最后一袋，往秤盘里放了一粒石子。他把石子交给儿子，让他明年还用这杆秤试试。','石子','卖粮人','秤盘上还剩一点重量'],['旧车辙','两辆马车在窄巷里迎头碰上。车夫都下了车，一人牵住对方的马，把车倒回路口。','马车','赶车人','两个赶车人交换了缰绳'],['收信','村塾放学了。门外还坐着个老人，等最小的孙子出来给他念信。他把长凳擦了两遍。','家书','等信的老人','门外的长凳够两个人并肩坐']],
+[['空屋有客','那家人搬走后，屋里开了一间裁缝铺。女孩回来取落下的东西，掌柜让她站到门边，替她量了个身高。','木尺','裁缝','旧屋里又有了小孩的身量'],['一张空凳','旧街上还有一家铺子照常摆板凳。客人把包袱搁在脚边，给一个总比他们晚来的老朋友留着位置。','行囊','卖饼人','那张空凳每天都有人擦'],['送灯','一个孩子把油灯从屋里端到门外，等卖馄饨的人收摊。路过的人都借他的光看清了脚下的台阶。','油灯','等人的孩子','巷子里多了一级看得见的台阶'],['认门','新搬来的人把红纸剪成两只鸟，贴在院门上。小女儿放学回家，从巷口一户户数过来。','红纸','放学的女孩','两只纸鸟替一个孩子认门']],
+[['打铁声停了','铁匠把铺子交给徒弟，自己坐在门口喝茶。每当屋里有一锤落得太轻，他就拿碗盖在桌上补一下。','茶碗','老铁匠','碗盖替徒弟补上了一锤'],['磨镜','有人拿一面旧镜来磨，特意嘱咐背面的字千万别碰。磨镜人把字拓在纸上，才肯接过来。','铜镜','磨镜人','旧字留在了纸上'],['桥下','一只风筝落在桥下。几个孩子从两头赶过去，谁也不肯先伸手，生怕把水里的另一只惊走。','风筝','桥边的孩子','水底还有另一只风筝'],['补鞋','修鞋人把儿子寄回来的布鞋拆开了。他想看一看，孩子在外面学会了哪一种针脚。','布鞋','修鞋人','父亲一针针拆开儿子的手艺']]]
+const firstStory=[
+['河滩上的雁','一群雁已经飞远。剩下的一只从河对岸折回来，飞得很低。撑船人原本正弯腰收缆，手在水里泡了好一阵，才想起来把绳子提上船。','孤雁','撑船人','那人忘了把手从水里抽出来'],
+['搬家的人','桌子搬出去以后，地上留下四个浅色的方块。小女孩蹲下去，把手掌按在其中一个上面。巷口有人叫她。她答应了一声，跑出去，又折回来，从窗台上拿走一把缺了两齿的梳子。','旧梳子','搬家的女孩','地上有四块从没晒过太阳的地方'],
+['桥边的铁匠','老人带来一把断剑。铁匠问他想换多少斤铁，老人说要先称一称。等秤杆平了，他看了一眼，把剑收回鞘里。铁匠把秤放在脚边，没再招呼下一位客人。','断剑','铁匠','秤杆刚平，那人就改变了主意']]
+const closer=['船夫把浸湿的手在衣襟上擦了擦，指给你看雁刚才飞过的地方。','她把梳子插进头发里，腾出两只手，去帮她爹抬一条板凳。','老人过桥的时候，把那把剑从右手换到了左手。']
+const roadKey=(a,b)=>[a,b].sort().join('')
+function arrive(i){
+let prev=g.c,n=g.history.length,vis=g.history.filter(h=>h.c===i),left=visits[i].filter(s=>!vis.some(h=>h.story===s[0]))
+let story=vis.length?(vis.length===1?visits[i][0]:sample(left,1)[0]||visits[i][0]):firstStory[i]
+let k=roadKey(prev,i),road=n&&i!==prev?roads[k][g.history.filter(h=>h.route===k).length%2]:null
+Object.assign(g,{c:i,prev,route:road?k:null,road,found:null,story,season:Math.floor(Math.random()*4),visit:vis.length,answer:'',seen:null,eventFeel:null,mode:'',fix:{},a:[],roll:null,required:null,shadow:false,look:false})
+g.localTheme=['归来','搬迁','修补'][i];g.themes=unique([...g.themes,g.localTheme]);phase(road?'road':'town')}
+function roadPick(x){g.found=x;if(x)g.themes=unique([...g.themes,"偶遇"]);phase('town')}
+const poemsAt=['早市','借阴','归巢','听水']
+function extraScene(){let i=g.c,e=g.story,h=recent(),n=who(),r=g.road
+if(g.phase==='road')return small(cities[g.prev]+'  →  '+where()+'　途中')+head(r[0])+p(r[1])+cards([2,4],j=>btn(r[j],'今年可以写到'+r[j+1],"roadPick('"+r[j+1]+"')"))+B('继续赶路，不停留','roadPick(null)')+p(small('路上停留不会多过一年。'))
+if(g.phase==='town')return head((i===g.home?(g.prev!==i?'回到故乡 · ':'家乡 · '):g.visit?'重回':'初到')+where()+' · '+seasons[g.season])+(i===g.home?p(['你知道哪段土墙背风。车夫们还没扎好挡风的布，你已经绕到了墙后。','你从小就知道，城门口的集散得晚。抄近路回家，得从卖布的摊子底下钻过去。','你小时候常蹲在桥洞边，看谁家的菜叶先从另一头漂出来。今天那里又蹲了两个孩子。'][i]+(g.prev!==i?'你想起小时候的'+g.initial[0]+'。':'')):'')+p(towns[i][g.season])+small('在这里可以写「'+g.localTheme+'」。离开后也能再写。')+(g.visit>3&&h?p('你又见到了老街上的熟人，他问起你上回的《'+h.v[0]+'》。'):'')+(g.found?note('路上你记住了「'+g.found+'」。它会出现在今年第一次意象选择里。'):'')+go('进城看看',"phase('event')")
+if(g.phase==='event')return head(e[0])+p(e[1])+(!g.visit?det('再看一会儿',p(closer[i])):'')+p('你先注意到了什么？')+cards(unique([e[2],...group(i),...(g.found?[g.found]:[])]),x=>btn(x,items[x].d,"observation('"+x+"')"))
+if(g.phase==='meet')return head((h?'再见':'遇见')+n)+p(h?'「上次你写过，'+h.line+'。'+(h.answer?'我记得当时你说，'+h.answer+'。':'')+'今天想从哪儿写起？」':g.visit?'你们在街边碰面。他问你今天留意到了什么。':events[i][2])+note('你留意到'+g.seen+'，感到'+g.eventFeel+'。'+(g.newLearn?'你已经熟悉这种感受。写它时可以试两种结尾。':''))+p(h||g.visit?'你们找了个地方坐下。':'「'+events[i][3]+'」')+actions(go('一起写诗',"phase('modes')"),h?B('和他聊聊',"phase('talk')"):small('一起写过诗，下次就能聊聊。'),B('听听他会怎么写',"phase('listen')"),B('想自己写一首',"begin('alone')"))
+if(g.phase==='talk'){
+let q=['「一只鸟飞过去，水上会留下什么？」','「要是换作你搬家，最后会回来拿什么？」','「人为什么会舍不得一件已经坏掉的东西？」'][i],opts=[['我想看留下来的人','我想一直看着那只鸟'],['一件别人用过的东西','我想再站一会儿，什么也不拿'],['那件东西使我想起了一个故事','修一修，兴许还能用']][i]
+return head(n)+p(q)+(g.answer?note('你说，'+g.answer+'。')+p([['「那咱们各写一首。都得写那只雁，看谁还能让人看见岸上。」','「雁飞远了，写它也可以从最后一声叫起。」'],['「我也常想起一个人。梦里她还坐在窗前梳头。你有这样一个人吗？」','「我搬过好几回家。真到了关门的时候，总想多找一件差事。」'],['「那就各挑两个旧故事，写写眼前这个人。你先挑。」','「那就借两个老故事，给它找个新用处。」']][i][opts.indexOf(g.answer)])+actions(go('听他出题',"phase('special')"),B('换种方式写',"phase('modes')")):cards(opts,(x,j)=>btn(x,'回答'+n,"g.answer='"+x+"';draw()")))+B('回到刚才',"phase('meet')")}
+}
+function here(){return unique([ev()[4],...(g.found?[g.found]:[])])}
+function titleChoices(){
+let v=journeyPoem(g.a,g.variant)
+return unique([v[0],g.a[0],g.story[0],where()+seasons[g.season]+'日','无题'])
+}
+function honors(){let a=g.history.filter(h=>!h.shadow),out=[]
+if(a.length===5&&a.every(h=>h.a[3]===a[0].a[3]))out.push(['故人入梦','喜极而泣','上下求索','依依惜别','高山仰止','闲云野鹤'][feelings.indexOf(a[0].a[3])])
+if(a.some(h=>h.liked&&h.result.endsWith('胜出')))out.push('虽败犹荣')
+if(a.length&&a[0].result==='你赢了')out.push('青出于蓝')
+if(new Set(a.map(h=>h.c)).size===3)out.push('三城行记')
+if(g.history.some(h=>h.shadow&&h.result==='你赢了'))out.push('昨日之我')
+return out}
+function medals(){let l=honors();return l.length?section(head('旅途中得到的称号')+chips(l)+small('只作纪念，不影响胜负。')+(g.history.length>=5?det('再读五首诗的末句',g.history.slice(0,5).map(h=>p(h.v.at(-1))).join('')):'')):''}
+
+function observation(x){g.seen=x;phase('sense')}
+function respond(f){g.eventFeel=f;g.newLearn=!g.learned.includes(f)&&g.familiar.includes(f);emotion(f);if(!g.history.length)begin('free');else phase('meet')}
+function verse(v,by='',mark=''){return '<section class="verse">'+small(by)+head('《'+v[0]+'》')+p(v.slice(1).map(l=>l===mark&&l?'<em>'+l+'</em>':l).join('<br>'))+'</section>'}
+const challengeNames=['雁丘 · 写孤雁','小轩窗 · 挑战《江城子》','用两个典故写一首诗'],challengeDesc=['必须写到孤雁。你可以把它放到第二次再选。','苏轼问你有没有怀念的人。情感固定为怀念，对手使用原词。难度很高。','前两次改选典故。双方用不同的故事说自己的感受。']
+const topics=['指定意象','指定主题','指定情感','指定手法','指定美学']
+function travelChoice(i){arrive(i)}
+function scene(){
+let more=extraScene();if(more)return more;let e=ev(),i=g.c,h=recent(),ret=h?'上次你在这里写了《'+h.v[0]+'》。':'',name=who()
+switch(g.phase){
+case 'travel':return head('明年去哪里？')+(g.history.length===4?note('下一首是第五首。提交以后，随身的六件东西会一直带到树下。现在可以整理。'):'')+p('你可以留下，也可以去另一座城。每年完成一首诗，交谈和选题不占时间。')+cards(cities,(t,j)=>btn((i===j?'留在':'前往')+t+' · '+poets[j],(i===j?'留城会有新的事情。':'途中 · '+roads[roadKey(i,j)][g.history.filter(h=>h.route===roadKey(i,j)).length%2][0]+'。')+group(j).join('、')+'。'+(g.history.some(h=>h.c===j&&h.mode!=='alone')?'你们曾经一起写过诗。':g.history.some(h=>h.c===j)?'你曾在这里写过诗。':events[j][0]),'travelChoice('+j+')'))+pack()
+case 'sense':return head('看到'+g.seen+'，你有什么感受？')+p(items[g.seen].m+'。')+feelingsPick('respond',e.slice(5,7))+small('这次的感受会带进今天的写作。你仍然可以换一种心情。')
+case 'listen':return verse(voices[i],name+' · 游戏原创示例')+p(['「雁已经飞走了。你看，我写的是停下来听雁叫的人。」','「我想写搬家。最后留下来的，是这间屋子里的声音。」','「我问铁匠那把剑有多重。他没回答，伸手给我看。」'][i])+go('选择怎么比试',"phase('modes')")
+case 'modes':return head('和'+name+'怎么写？')+note('两人交换诗，再由你独自看星图。唱和与合作不分胜负。')+p('今年只收录一首正式作品。你可以先看题目，再决定。')+cards([['自由创作','你们各写一首，题材不限。适合第一次玩。',"begin('free')"],['同题创作','你来指定意象、主题、情感、手法或美学。',"phase('topic')"],[challengeNames[i],challengeDesc[i],"phase('special')"],['唱和','先读他的诗，再选一句回应。没有胜负。',"phase('reply')"],['合作','他选一样事物，你完成其余选择。共同署名。',"begin('coop')"]],a=>btn(...a))+B('回到交谈',"phase('meet')")
+case 'topic':return head('你想让两首诗有什么共同点？')+topics.map((t,j)=>det(t,actions(...[unique([...group(i),...here(),...g.bag]),g.themes,feelings,pools(4),g.eyes][j].map(x=>B(x,"begin('same',"+j+",'"+x+"')"))))).join('')+B('返回',"phase('modes')")
+case 'special':return head(challengeNames[i])+p(['「那只雁为什么回来？你可以写它，也可以从别的东西写起。」','「我梦见过她在窗前梳头。你呢？你也有一个怀念的人吗？」','「旧故事讲到今天，还剩下什么？你我各挑两个，把它们写进同一首诗里。」'][i])+note(challengeDesc[i])+(i===1?verse(classic,'苏轼 · 原作'):i===2?det('先看六个典故',lore.map(x=>p(x+' · '+items[x].m)).join('')):'')+actions(B('换个题目',"phase('modes')"),go('接受挑战',"begin('special')"))
+case 'reply':return verse(voices[i],name+' · 游戏原创示例')+head('你想回应哪一句？')+cards(voices[i].slice(1),(x,j)=>btn(x,'用这句开头，接着写下去。',"begin('reply',"+(j+1)+")"))+B('返回',"phase('modes')")
+}}
+const modeNames={alone:'独自写诗',free:'自由创作',same:'同题创作',special:'特别挑战',reply:'唱和',coop:'合作',shadow:'与过去的自己对决'}
+function begin(mode,j=0,x=''){
+let i=g.c,s=mode==='special',shadow=mode==='shadow',fix={},req=null
+if(mode==='same'){if(!j)req=x;else fix[j+1]=x}
+if(mode==='coop')fix[0]=ev()[4]
+if(s&&i===0)req='孤雁'
+if(s&&i===1)fix[3]='怀念'
+Object.assign(g,{titleChoice:null,fix,required:req,shadow,mode,allude:s&&i===2,line:mode==='reply'?voices[i][j]:'',a:[],roll:null,rerolls:3,pin:null,expanded:false,variant:false,edit:false,old:null,passed:[],revised:false})
+phase('dice')}
+function pools(k){if(k<2)return g.allude?lore:unique([...g.bag,...group(g.c),...here()])
+if(k===2)return g.themes
+if(k===5)return g.eyes
+if(k===3)return feelings
+return unique([...styles.slice(0,4),...g.styles,...(g.allude?['用典']:[])])}
+function locked(k){return g.fix[k]||(k===1&&g.required&&g.a[0]!==g.required?g.required:null)}
+function options(k){return pools(k).filter(x=>k>1||!g.a.slice(0,2).includes(x))}
+function deal(){
+let k=g.a.length,q=options(k),old=g.roll||[],a=g.pin?[g.pin]:[],push=x=>{if(x&&q.includes(x)&&!a.includes(x)&&a.length<3)a.push(x)},from=arr=>{let left=arr.filter(x=>q.includes(x)&&!a.includes(x));push(sample(left.filter(x=>!old.includes(x)),1)[0]||sample(left,1)[0])}
+if(k<2&&!g.allude){
+if(!k&&!old.length)push(g.required)
+if(!old.length&&!k){push(g.found);push(g.seen)}
+from(g.bag);from([...group(g.c),...here()])}
+if(k===2&&!old.length){push(g.localTheme);if(g.found)push("偶遇")}
+if(k===3&&!old.length)push(g.eventFeel)
+if(k===4&&!old.length){if(g.allude)push('用典');else if(!g.history.length)push('白描')}
+while(a.length<Math.min(q.length,3))from(q)
+if(old.length){g.rerolls--;g.passed.push(...old.filter(x=>!a.includes(x)))}
+g.roll=a;g.pin=null;g.expanded=false;draw(false)}
+function pick(x){let k=g.a.length;g.passed.push(...(g.roll||[]).filter(y=>y!==x));g.a.push(x);g.pin=null;g.expanded=false;g.roll=null
+if(g.a.length===6){phase('draft');return}phase('dice')}
+function cardSource(x){return [g.initial.includes(x)?['家里','童年','少年'][Math.floor(g.initial.indexOf(x)/2)]:g.bag.includes(x)?'随身':'',group(g.c).includes(x)?where():'',ev()[4]===x?'本次事件':'',g.found===x?'途中':'',lore.includes(x)?'典故':''].filter(Boolean).join(' · ')}
+function desc(x,k){if(k<2)return cardSource(x)+'<br>'+(lore.includes(x)?items[x].m:items[x].d)
+if(k===2)return themes[x][0]
+if(k===5)return eyes[x][0]
+if(k===3)return asks[feelings.indexOf(x)]+(g.learned.includes(x)?' · 可比较结尾':g.familiar.includes(x)?' · 曾经感受过':'')
+return explain[styles.indexOf(x)]}
+function progress(){return labels.map((l,j)=>chip(g.a[j]||((g.allude&&j<2?['主要典故','次要典故'][j]:l)),j===g.a.length?'current':'')).join('')}
+function task(){return g.required?'至少写到一次「'+g.required+'」。第一次没选，第二次就会用它。':g.allude?'选两个典故。可以点开每个步骤下方的说明。':g.line?'回应「'+g.line+'」。':g.mode==='coop'?who()+'选了'+g.fix[0]+'，由你接着写。':Object.keys(g.fix).length?'双方的'+labels[Object.keys(g.fix)[0]]+'都是「'+Object.values(g.fix)[0]+'」。':g.shadow?'对方会用你过去五年最常选的东西写诗。试试保留熟悉的感受，换一种写法。':'题材不限。'}
+
+function dice(){let k=g.a.length,L=locked(k),a=g.roll,t=g.allude&&k<2?['主要典故','次要典故'][k]:labels[k],q=options(k)
+let html=small(modeNames[g.mode]+' · '+(g.shadow?'过去的你':who()))+p(task())+progress()+head('第'+(k+1)+'次 · '+t)
+if(L)return html+note('这次由题目确定，不用掷骰。')+go('使用「'+L+'」',"pick('"+L+"')")
+html+=p(g.allude&&k<2?'选一个故事，看看它能不能替你说出想说的话。':tips[k])
+if(!a)return html+actions(go('⚄　掷骰，看看有哪些选择','deal()'),!k&&g.history.length?B(g.shadow?'回到树下':'重新选题',g.shadow?"phase('tree')":"phase('modes')"):'')+small('每次出现三个选项。这首诗还可以重掷'+g.rerolls+'次。')+(k===0?guide():'')
+let extra=[2,3,5].includes(k)?q:k===4?unique([...g.styles,...(g.allude?['用典']:[])]):[]
+html+='<div class="deal">'+cards(a,(x,j)=>btn('<span class="dice">'+['⚀','⚂','⚄'][j]+'</span>'+x,desc(x,k),"pick('"+x+"')"))+'</div>'
+if(extra.some(x=>!a.includes(x)))html+=det(k===3?'选择其他感受（不消耗重掷）':'查看其余选择',cards(extra.filter(x=>!a.includes(x)),x=>btn(x,desc(x,k),"pick('"+x+"')")))
+if(g.rerolls&&q.length>a.length)html+=actions(B('重新掷骰 · 还可用'+g.rerolls+'次','deal()'))+(g.history.length?small('重掷前可以先保留一项。')+actions(...a.map(x=>B((g.pin===x?'✓ ':'保留 ')+x,"g.pin=g.pin==='"+x+"'?null:'"+x+"';draw(false)",g.pin===x?'on':''))):small('重掷会换掉候选项，牌少时可能再次出现。'))
+return html+guide()}
+
+function myPoem(){let v=journeyPoem(g.a,g.variant);if(g.titleChoice)v[0]=g.titleChoice
+if(g.mode==='reply')v.splice(1,0,'「'+g.line+'」','')
+if(g.mode==='coop')v.splice(1,0,g.visit?g.story[4]:['雁往回飞的时候，我也回了头','女孩把梳子握在手里，跑下楼去','老人走后，铁匠摊开手'][g.c],'')
+return v}
+function editable(k){return !g.fix[k]&&g.a[k]!==g.required}
+function revise(k,x){g.old=[...g.a];g.a[k]=x;g.variant=false;g.revised=true;g.edit=false;draw()}
+function draft(){let f=g.a[3],m=g.learned.includes(f),s=progress()+verse(myPoem(),g.mode==='coop'?who()+'与你 · 草稿':'你的草稿')+det('重新取题',actions(...titleChoices().map(x=>B(x,"g.titleChoice='"+x+"';draw()",g.titleChoice===x?'on':'')),B('恢复自动题名','g.titleChoice=null;draw()')))
+if(m){let v=journeyPoem(g.a,!g.variant);s+=det('你熟悉「'+f+'」。看看另一种结尾',p(v.slice(g.a[4]==='七言'?-1:-3).join('<br>'))+B('换用这个结尾','g.variant=!g.variant;draw()'))}
+if(!g.revised)s+=det('定稿前可以重新选择一项',p('不消耗重掷。改完还可以恢复原稿。')+g.a.map((x,k)=>editable(k)?det(labels[k]+' · '+x,actions(...options(k).filter(y=>y!==x).map(y=>B(y,"revise("+k+",'"+y+"')")))):'').join(''))
+else s+=B('恢复原稿','g.a=g.old;g.revised=false;g.variant=false;draw()')
+return s+actions(go(g.mode==='alone'||g.mode==='coop'||g.mode==='reply'?'收录到诗集':'交给'+(g.shadow?'过去的自己':who())+'读','finish()'))+small('提交后正式作品会保留。你可以在诗集里另写私人改稿。')}
+function most(a){return unique(a).sort((x,y)=>a.filter(v=>v===y).length-a.filter(v=>v===x).length)[0]}
+function past(){let a=labels.map((_,i)=>most(g.history.slice(0,5).map(h=>h.a[i])));if(a[0]===a[1])a[1]=most(g.history.slice(0,5).map(h=>h.a[1]).filter(x=>x!==a[0]));return a}
+function opponent(){
+if(g.shadow)return past()
+let i=g.c,n=g.history.filter(h=>h.c===i).length%3
+let a=[
+[['雁群','土堡','黄昏','不舍','托物'],['西北风','雁群','清晨','敬畏','白描'],['土堡','孤雁','深夜','怀念','叙事']],
+[['小窗','旧梳子','深夜','怀念','今昔对照'],['猎鹰','城楼','午间','自在','叙事'],['城楼','小窗','清晨','好奇','写给你']],
+[['断剑','石桥','清晨','好奇','白描'],['芦苇','泉眼','午间','自在','叙事'],['石桥','断剑','深夜','怀念','托物']]][i][n]
+if(g.mode==='special'&&i===0)a=['孤雁','土堡','黄昏','不舍','托物']
+if(g.allude)a=['闻鸡起舞','莼鲈之思','清晨','不舍','用典']
+if(g.required&&!a.includes(g.required))a[1]=g.required
+a[2]=[g.localTheme,'离别','等待'][n];a[5]=['极简主义','现实主义','浪漫主义'][i];for(let k in g.fix)a[k]=g.fix[k]
+return a}
+function finish(){
+if(g.phase!=='draft')return
+let a=[...g.a],i=g.c,v=myPoem(),b=opponent(),boss=g.mode==='special'&&i===1,duet=['coop','reply','alone'].includes(g.mode),w=g.shadow?'过去的你':who(),enemy=g.mode==='special'?specialRivals[i]:duet?voices[i]:g.mode==='free'?rivals[i][g.history.filter(h=>h.c===i).length%3]:journeyPoem(b,!g.variant),line=v.find(l=>l===items[a[0]].m)||v[2]
+let own=rate(v),other=duet?null:rate(enemy),cmp=other?own.total-other.total:0
+let result=g.mode==='alone'?'独自完成':duet?g.mode==='reply'?'完成唱和':'共同完成':cmp>0?'你赢了':cmp<0?w+'胜出':'平手'
+let liked=!!(g.mode!=='alone'&&!g.shadow&&(a.includes(g.seen)&&a[3]===g.eventFeel||a[4]===styles[4+i]||g.mode==='special'||g.answer&&a.includes(g.seen)))
+let old=recent(),style=styles[4+i],gift='',card=''
+if(liked&&!g.styles.includes(style)){g.styles.push(style);gift=style}
+if(liked&&(boss||old?.liked||g.mode==='special')&&!db.cards.includes(w)){db.cards.push(w);card=w}
+let feedback=g.shadow?'五年里，你常从'+b[0]+'写起，常用'+b[4]+'。这次你选了'+a[0]+'和'+a[4]+'。':[
+'「'+line+'」这一句让我停下来了。'+(liked?'你写的是'+a[0]+'，我却想起一个站在那里看的人。':'你肯不肯再说说，当时是谁看见的？'),
+'我又读了一遍「'+line+'」。'+(liked?'我也有一件舍不得丢的小东西。哪天讲给你听。':'我还想听你多讲一点，后来呢？'),
+'「'+line+'」。'+(liked?'不用再告诉我你想说什么了。这一句我会记住。':'要是从这里开始往下写，会怎么样？')][i]
+let why='',prize=cmp>0&&!g.shadow?w+' · '+['汾水','小窗','北固亭'][i]:''
+if(old?.reply&&old.reply.startsWith('你说')&&g.mode!=='alone'&&!g.shadow)feedback='上次你让我重读「'+old.enemy.find((x,j)=>j&&x&&old.reply.includes(x))+'」。今天换我来读你的。'+feedback
+if(g.mode==='alone'){feedback='在'+where()+'，你记下了'+g.seen+'。这一年没有请人评判。';w='自己'}
+let known=g.learned.includes(a[3]);emotion(a[3])
+let h={own,other,prize,c:i,story:g.story[0],season:seasons[g.season],route:g.route,found:g.found,answer:g.answer,journey:g.road?.[0],a,v,b,enemy,line,w,result,why,feedback,liked,card,gift,mode:g.mode,task:task(),year:g.history.length+1,shadow:g.shadow,first:g.first,home:g.home,kid:g.kid,seen:g.seen,eventFeel:g.eventFeel,learn:!known&&g.learned.includes(a[3]),passed:unique(g.passed).filter(x=>items[x]&&!a.includes(x)),id:Date.now()+'-'+Math.random(),variant:g.variant}
+g.history.push(h);db.book.push(h);phase(g.shadow||g.mode==='alone'?'result':'exchange')}
+function result(h){let duel=!['coop','reply','alone'].includes(h.mode)
+return small((h.shadow?'第五年之后':cities[h.c]+' · 第'+h.year+'年')+'　'+modeNames[h.mode])+p([h.season,h.journey,h.story].filter(Boolean).join(' · '))+p(h.task)+verse(h.v,h.mode==='coop'?h.w+'与你':'你的作品',h.line)+chips(h.a)+(['coop','alone'].includes(h.mode)?'':verse(h.enemy,h.w+(h.enemy[0]===classic[0]?' · 原作':' · 游戏创作')))+head(h.result)+(duel?section(h.why):'')+note((h.liked?'<b>'+h.w+'认可了你的诗</b>':h.w)+p(h.feedback))+(h.gift?section('学会了「'+h.gift+'」。'+explain[styles.indexOf(h.gift)]+'以后选写法时可以直接使用。'):'')+(h.card?section('获得人物卡 · '+h.card+'。你可以在诗集查看这次相遇。'):'')+(h.learn?p('你越来越熟悉「'+h.a[3]+'」。下次写它时，可以比较两种结尾。'):'')}
+function shelf(){return unique([...g.known,...g.bag])}
+function storeItem(x){g.known=unique([...shelf(),x]);if(g.history.length>=5){phase('tree');return}g.swap=x;phase('swap')}
+function changeBag(k){if(k!==-1&&g.history.length<5)g.bag[k]=g.swap;phase(g.history.length===5?'tree':'travel')}
+function pack(){let left=g.known.filter(x=>!g.bag.includes(x));return det('整理随身意象',chips(g.bag)+p('从收藏里选一样，可以换下随身的一样。换下的仍然保留。')+(left.length?actions(...left.map(x=>B(x,"storeItem('"+x+"')"))):small('还没有额外收藏。')))}
+function later(){let h=g.history.at(-1),n=g.history.length
+switch(g.phase){
+case 'exchange':return exchange(h)
+case 'result':return sky(h)+medals()+study(h)+(h.shadow||h.path?actions(go(h.shadow?'回顾五年':'挑一样东西带走',h.shadow?"phase('end')":"phase('collect')"),B('查看诗集',"overlay('book')")):'')
+case 'collect':{let all=unique([...group(g.c),...here(),...(g.allude?h.a.slice(0,2):[])]).filter(x=>!shelf().includes(x));return head('你想记住什么？')+(g.history.length===5?note('这件东西会放进收藏，树下写作仍使用原有的六件。'):'')+p('选一样放进收藏。离开'+where()+'后，把它带在身上就能继续用。胜负不影响这次选择。')+cards(all,x=>btn(x,items[x].d,"storeItem('"+x+"')"))+B(all.length?'这次不带':'都已收藏，继续','changeBag(-1)')}
+case 'swap':return head('已经收藏了'+g.swap)+p('你可以带六样。要把哪一样留在收藏里？')+cards(g.bag,(x,i)=>btn('换下'+x,items[x].d,'changeBag('+i+')'))+go('暂时不换','changeBag(-1)')
+case 'tree':return head('第五年 · 与过去的自己比一次')+p('你在树下翻开五年的作品。有人在另一边读你的第一首诗。')+note('「'+g.history[0].line+'」')+p('过去的你会用这五年最常选的意象、主题、感受、手法和美学。出现次数相同，先选过的优先。')+chips(past())+p('两首诗按相同的六项规则比较。')+go('再写一首',"begin('shadow')")+note('第五首提交时，你带着以下六样东西。写完这次之前不能更换。')+chips(g.bag)
+case 'end':{let a=g.history.slice(0,5),first=a[0],forgot=first.passed.find(x=>!a.some(t=>t.a.includes(x)))
+return head('五年里，你记住了什么？')+medals()+p('十五岁那年，你在'+cities[g.home]+'出门，带着'+g.first+'。')+note('第一年　'+first.line+'<br>这一次　'+h.line)+p('你最常写到'+past()[0]+'，最常用的写法是'+past()[4]+'。'+(forgot?'第一年你看见过'+forgot+'，后来一直没写它。':'你曾经放下的意象，后来也有了别的机会。'))+a.map(t=>det(t.year+' · '+cities[t.c]+'　《'+t.v[0]+'》',verse(t.v)+chips(t.a))).join('')+actions(go('翻开诗集',"overlay('book')"),B('开始另一段人生','resetGame()'))}}
+}
+function star(j){db.book[j].star=!db.book[j].star;save();$('star'+j).textContent=db.book[j].star?'★ 已收藏':'☆ 收藏'}
+function book(){if(g?.phase==='exchange')return head('先读完彼此的诗，再打开诗集。');return head('我的诗集')+p('胜局纪念卡')+chips(unique(db.book.map(h=>h.prize).filter(Boolean)))+p('人物卡　'+(db.cards.length?db.cards.join('、'):'还没有获得。特别挑战或重逢时获得认可，就有机会留下人物卡。'))+actions(B('导出全部作品 TXT','download()', '',!db.book.length))+(!db.book.length?p('完成第一首诗后，你可以在这里重读、收藏或改写。'):'')+db.book.map((h,j)=>det((h.star?'★ ':'')+(h.shadow?'尾声':'第'+h.year+'年')+'　《'+h.v[0]+'》 · '+h.w,small(cities[h.home]+' · '+childhood[h.kid][0]+'　看到'+h.seen+'，你感到'+h.eventFeel+'。')+result(h)+sky(h,true)+'<button id="star'+j+'" onclick="star('+j+')">'+(h.star?'★ 已收藏':'☆ 收藏')+'</button>'+p('私人改稿会自动保存，不影响比赛结果。')+'<textarea aria-label="私人改稿" rows="9" oninput="db.book['+j+'].note=this.value;save()">'+esc(h.note??h.v.slice(1).join('\n'))+'</textarea>')).reverse().join('')}
+function download(){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff诗人的旅程\n\n'+db.book.map(h=>[(h.star?'★ ':'')+cities[h.c]+' · '+h.w+' / '+h.result,h.a.join(' · '),...h.v,h.feedback,h.reply||'',h.prize||'',h.path?'点亮 '+h.path:'','星图 '+h.own.total+(h.other?' / '+h.other.total:''),h.note?'私人改稿\n'+h.note:''].join('\n')).join('\n\n')],{type:'text/plain;charset=utf-8'}));a.download='诗人的旅程-我的诗集.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+function intro(){return landscape()+p("在这里，不同时代的诗人走在同一条路上。你从十五岁开始，每年写一首诗。看到一群雁，你可以写离开，也可以写回来。不会作诗也没关系，选好六样东西，就能读到草稿。")+p("诗人会当面说出自己的看法。夜里，祖先会把两首诗的分数写在星空里。只有屏幕前的你看得见。")+head('你在哪里长大？')+p('选一个故乡，回想一件童年的事。十五岁起，每年写一首诗。你可以留在故乡，也可以带六件东西去别处，看看一路上会遇见谁。')+cards(cities,(t,i)=>btn(t,places[i]+'<br><br>先遇见'+poets[i]+'　→','start('+i+')'))+small('单人 · 约 15 至 25 分钟。进度仅保存在当前浏览器。人物相遇和对白为虚构。')}
+const themes={
+离别:['有人先走，留下的人做了什么？','车走了，我还举着手','有人从对面走来，也朝我挥了挥','车行十里手犹招'],
+等待:['等得久了，人会做些什么？','约好在这里等你','我把地上的方砖一块一块走完','数尽阶砖人未来'],
+归来:['回来时，哪里变了？','我凭记性去推那扇门','手落在一堵新墙上','归来门外已成墙'],
+搬迁:['临走还要带走什么？','屋里最后搬走的是桌子','四条腿留下四小块白地','移桌方知地本白'],
+修补:['补过的地方还认得出吗？','师傅把裂口转到背面','我请他转回来','补处偏朝日下看'],
+偶遇:['两个陌生人怎样走到一起？','那人问路，正好我也去','一路上，谁也没问谁的名字','同行十里未通名']}
+const eyes={
+现实主义:['看一个人正在做的事','街边的人收起摊子','把今天的零钱分成两堆','街头收市数零钱'],
+浪漫主义:['让愿望改变眼前的景物','我要是能把天拉近一点','就能把手搭在北斗上','欲借长天作短桥'],
+极简主义:['删去解释，让两幅画面紧挨着','','','风住空庭一叶翻'],
+印象主义:['跟随光线和颜色','一片亮光在墙上挪动','细细的灰尘，一半金黄','斜光分作浅深黄'],
+象征主义:['让一件东西反复出现','口袋里那把钥匙','又在找它的门','一匙终夜叩千门'],
+内心独白:['把心里相互冲突的话留下','我得把这件事说清楚','可我刚才说到哪儿了','欲言又怕有人听'],
+口语诗:['保留说话的停顿和反问','你说，事情就这么巧？','我那天还真在场','说来也巧我曾来'],
+回环:['让开头换个意思回来','我又走了一遍那条路','这回从另一头开始','走到桥头又折回'],
+超现实主义:['把梦里的因果带入日常','我从自己的袖子里','倒出昨夜没走完的街','袖中倒出半条街']}
+const paths=Object.keys(eyes).slice(3),names=['意象','关联','情感','语言','结构','独创'],caps=[20,15,20,15,15,15]
+function journeyPoem(a,variant=false){
+let [x,y,t,f,s,z]=a,A=items[x],D=items[y],T=themes[t],E=eyes[z],k=g.season
+let raw=poem([x,y,times[k],f,s],variant),title=[x,'临行前','等人','旧址','空屋','修补','同路'][Object.keys(themes).indexOf(t)+1]
+if(s==='七言')return [title,E[3],A.a,D.b,T[3],sevenTime[k],raw.at(-1)]
+let end=raw.slice(raw.lastIndexOf('')+1),body=raw.slice(1,raw.lastIndexOf('')).filter(l=>l&&l!==timeLine[k]&&!l.startsWith('如今又是')&&!l.startsWith(times[k]+'，'))
+if(s==='写给你')title='给你'
+if(s==='今昔对照')body.splice(3,2);if(s==='今昔对照')body.splice(1,0,'今天我又经过这里')
+if(s==='用典'&&lore.includes(x))title=x
+if(end.some(l=>body.includes(l)))end=alt[feelings.indexOf(f)]
+let scene=g.found&&[x,y].includes(g.found)?g.road[6]:[x,y].includes(g.story[2])&&g.mode!=='coop'?g.story[4]:''
+if(g.mode==='coop'&&scene===g.story[4])scene=''
+let front=[T[1],T[2]],center=body,tail=end,frame=E.slice(1,3)
+if(z==='现实主义'){
+frame={离别:['售票的人数了两次','多出一张，正是我的'],等待:['沿街的铺子换了班','新来的伙计又问我要几碗'],归来:['墙根还钉着旧门牌','钉子换过了'],搬迁:['房东蹲下来','拿湿布擦了好半天'],修补:['他少收了我两块钱','说这一面用不着上漆'],偶遇:['到了岔路，他买了两个饼','先让我挑一个']}[t]}
+if(z==='浪漫主义')frame={离别:['那条路要是肯听我的','走到天边就该往回拐了'],等待:['我把星星一颗颗按进砖缝','给你铺完最后一段路'],归来:['我在墙上画了一扇门','故乡就从里面跑了出来'],搬迁:['只剩月光不肯走','我把它卷进了铺盖'],修补:['天边也有一道裂口','能不能请你一同补上'],偶遇:['我们一人提着河的一头','走过了整座城']}[t]
+if(z==='极简主义')return [title,...body.filter(l=>l===A.m||l===D.m||l.includes(D.r)||l.includes(A.r)||l.includes('你还')||l.includes('要是')||l.includes('我说')||l.includes('祖逖')), '',...front,'',...end]
+if(z==='浪漫主义'||z==='超现实主义'){front=body;center=[...frame,'',T[1],T[2]];frame=[]}
+if(z==='回环'){tail=[...end,'',T[1]+'，这一次是我先开口']}
+if(z==='象征主义'){tail=[...end,'','那把钥匙还在']}
+if(z==='口语诗'||z==='内心独白'){front=[...frame,...front];frame=[]}
+return [title,...front,'',...center,...(scene&&!body.includes(scene)?[scene]:[]),'',...frame,...tail]}
+function guide(){return !g.history.length&&!g.a.length?note(events[g.c][2]+' '+who()+'请你一起写首诗。先选两样事物。你刚才注意到了'+g.seen+'，可以从它写起。'):''}
+function rate(v){
+let lines=v.slice(1).filter(Boolean),str=lines.join(''),n=lines.length
+let nouns=/雁|墙|风|鸟|砖|土|门|云|手|花|孩|窗|桥|鹰|人|泉|苇|剑|光|灰|树|水|衣|车|雨|舟|山|月|头|霜|桌|路|雪|脸|眼|马|河|灯|鞋|泪|声|脚|屋|地|街|草|酒|坟|鬓|发|影|船|梳|指|叶|石/g
+let action=/挪|落|推|走|拉|倒|飞|举|说|摸|翻|收|听|响|吹|喊|抬|转|站|低|看|坐|回|问|开|捡|去|握|梳|望|顾|敲|流|叫|归|分|过|来|停|数|穿|伸|笑|放|搭|拆/
+let objects=unique(str.match(nouns)||[]),mov=lines.filter(l=>action.test(l)),turn=lines.filter(l=>/还|才|又|却|只|仍|原来|再|以前|如今|一面|忽|已经|正好|也|从前|竟|又是|直到|剩|这回|犹|未|纵使|相顾/.test(l))
+let repeat=objects.filter(x=>lines.filter(l=>l.includes(x)).length>1),persons=lines.filter(l=>/我|你|她|他|父|母|谁|有人|人|孩|客|相|家|梦|君|身|心|泪/.test(l))
+let lengths=lines.map(l=>l.replace(/[，。？！、]/g,'').length),meter=unique(lengths).length===1,contrast=Math.max(...lengths)-Math.min(...lengths)
+let pair=lines.filter(l=>unique(l.match(nouns)||[]).length>=2),close=lines.slice(-2).find(l=>action.test(l)||l.match(nouns)),same=n-unique(lines).length
+let density=Math.min(1,6/n),units=x=>Math.round(x*density)
+let raw=[9+Math.min(6,units(objects.length*2))+Math.min(5,units(mov.length*2)),7+Math.min(4,units(repeat.length*2))+Math.min(4,units(turn.length*2)),10+Math.min(5,units(persons.length*2))+Math.min(5,units(mov.filter(l=>persons.includes(l)).length*3)),15-(meter||contrast>=3?0:3)-same*2,8+(close?4:0)+(meter||v.includes('')?3:0),8+Math.min(7,units(pair.length*3))-same*2]
+let reasons=['物象字每种 2 分，至多 6。动作行每行 2 分，至多 5。','跨行重现的物象字和转折提示各计至多 4 分，每次 2 分。','人物或感受线索每行 2 分，同一行还有动作再计 3 分，各至多 5。','等长或长短相差至少三字得 3 分。重复整行每次扣 2 分。','末两行出现物象或动作得 4 分，分节或齐句得 3 分。','一行出现两种以上物象字计 3 分，至多 7。重复整行每次扣 2 分。这里只能估计意象组合。']
+let evidence=[objects.join('、')+' · 动作 '+mov.length+' 行',repeat.join('、')+' · 转折 '+turn.length+' 行','人物 '+persons.length+' 行 · 其中有动作 '+mov.filter(l=>persons.includes(l)).length+' 行',lengths.join(' / ')+' 字 · 重复 '+same+' 行',(meter?'齐句':v.includes('')?'分节':'连写')+' · '+(close||'末尾未识别到动作或物象'),pair.length+' 行 · '+(pair[0]||'没有识别到并置')+' · 重复 '+same+' 行']
+raw=raw.map(x=>Math.max(0,x));return {raw,total:raw.reduce((a,b)=>a+b,0),reasons,evidence}}
+function record(h,fields){Object.assign(h,fields);let b=db.book.find(t=>t.id===h.id);if(b)Object.assign(b,fields)}
+function replyTo(j){let h=g.history.at(-1);record(h,{reply:j<0?h.mode==='coop'?'你们一起署了名。':'你把诗还给他，没说话。':'你说，「我想再听一遍这句。'+h.enemy[j]+'」'});phase('result')}
+function exchange(h){return head('交换作品')+verse(h.v,h.mode==='coop'?h.w+'与你':'你',h.line)+note(h.w+'说'+p(h.feedback))+(h.mode==='coop'?go('一起收好这首诗','replyTo(-1)'):verse(h.enemy,h.w+(h.enemy===classic||h.enemy[0]===classic[0]?' · 原作':' · 游戏创作'))+p('哪一句你想请他再读一遍？')+actions(...h.enemy.map((l,j)=>j&&l?B(l,'replyTo('+j+')'):'') ,B('静静读完','replyTo(-1)')))}
+function sky(h,archive=false){
+let a=h.own,b=h.other,points=[[180,42],[285,104],[285,220],[180,282],[75,220],[75,104]]
+let gap=b?a.raw.map((x,j)=>x-b.raw[j]):[],lead=gap.indexOf(Math.max(...gap.map(Math.abs))),trail=gap.indexOf(-Math.max(...gap.map(Math.abs)))
+let verdict=b?(gap.every(d=>!d)?'六项都相同。':(lead>=0?'你的「'+names[lead]+'」多得了 '+gap[lead]+' 分。':'')+(trail>=0?h.w+'在「'+names[trail]+'」上多得了 '+(-gap[trail])+' 分。':'')):''
+let map='<svg viewBox="0 0 360 324" role="img" aria-label="六项评诗星图" style="display:block;width:100%;max-width:450px;margin:auto;background:#102d39;border-radius:18px">'+
+Array.from({length:85},(_,j)=>'<circle cx="'+(j*97%360)+'" cy="'+(j*j*13%324)+'" r=".8" fill="#aac3c6" opacity=".48"/>').join('')+'<polygon points="'+points.join(' ')+'" stroke="#739599" fill="none"/>'+
+points.map(([x,y],j)=>'<g transform="translate('+x+' '+y+')" text-anchor="middle" fill="#ffebbc"><circle r="'+(11*a.raw[j]/caps[j])+'" opacity=".2"/><path d="M0 -10L2 -2L9 0L2 2L0 10L-2 2L-9 0L-2 -2Z"/><text y="-16" font-size="14">'+names[j]+'</text><text y="28" font-size="15">'+a.raw[j]+(b?' / '+b.raw[j]:'')+'</text></g>').join('')+'<text x="180" y="151" font-size="31" fill="#fff1d6" text-anchor="middle">'+a.total+(b?' : '+b.total:'')+'</text><text x="180" y="179" font-size="14" fill="#bed3d1" text-anchor="middle">'+(b?'你　·　'+h.w:'作品总分')+'</text></svg>'
+return (h.reply?p(h.reply):'')+head('祖先读诗 · '+h.result)+small('只有你能看见这份评判。'+(b?'左边是你，右边是'+h.w+'。':'本次只读一首。'))+map+(verdict?p('祖先的批注　'+verdict):'')+(h.prize?note('胜局纪念卡　'+h.prize):'')+(archive?'':note(h.feedback)+(h.liked?p(h.w+'欣赏你的诗。'):'')+(h.gift?p('学会手法「'+h.gift+'」。'):'')+(h.card?p('获得人物卡 · '+h.card):'')+(h.learn?p('熟悉了「'+h.a[3]+'」，以后可以换结尾。'):'')+det('重读作品',verse(h.v)+(b?verse(h.enemy,h.w):'')))+p('展开每项查看依据。超过六行时，计次加分乘以 6 ÷ 非空行数，四舍五入再封顶。离线规则只能识别部分字词和句式，无法判断一首诗真正有多新。')+names.map((x,j)=>det(x+'　'+a.raw[j]+(b?' / '+b.raw[j]:'')+'　· 满分 '+caps[j],small('起分 '+[9,7,10,12,8,8][j]+'。'+a.reasons[j])+p('你　'+a.evidence[j])+(b?p(h.w+'　'+b.evidence[j]):''))).join('')+(h.path?p('这一年点亮了「'+h.path+'」。'):'')}
+function countPath(x){return g.history.filter(h=>h.path===x).length}
+function light(j){let h=g.history.at(-1);if(h.path||h.shadow)return;record(h,{path:names[j]});if(countPath(names[j])===2)g.eyes=unique([...g.eyes,paths[j]]);draw()}
+function study(h){if(h.shadow)return det('五年的星图',B('回看点亮的星与诗作',"overlay('codex')"))
+if(h.path)return countPath(h.path)===2?note('已解锁「'+paths[names.indexOf(h.path)]+'」，下次选美学时可用。'):''
+return head('明年，你想多练什么？')+p('每年点亮一颗星。同一颗选两年，就能学会一种新的表达。胜负和分数都不限制选择。')+cards(names,(x,j)=>countPath(x)>=2?small('✦ '+x+' · 已学会'+paths[j]):btn(x+'　'+countPath(x)+'/2 → '+paths[j],eyes[paths[j]][0],'light('+j+')'))}
+const entries=[
+['金代诗人。赴并州应试途中，他听捕雁人讲起一对雁，把它们葬在汾水边。','摸鱼儿·雁丘词','读小序，再读「只影向谁去」。前面听来的故事，到了这里成了向一只雁提出的问题。把你诗里的一句陈述改成问句试试。','https://zh.wikisource.org/zh-hans/摸魚兒_(元好問)'],
+['北宋文学家，字子瞻，号东坡居士，曾任密州知州。','江城子·乙卯正月二十日夜记梦','从「十年」读到「小轩窗，正梳妆」，很长的一段时间落在一个日常动作上。写想念时，你还记得对方做过什么？','https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/resources/secondary-edu/lang/chi_chapter/P060.pdf'],
+['南宋词人。他在《永遇乐》中把眼前的京口、前人的战事和自己的记忆放进同一首词。','永遇乐·京口北固亭怀古','开头寻找孙仲谋，结尾问廉颇还能不能吃饭。读到最后，想一想这问题还可能在问谁。','https://zh.wikisource.org/zh-hans/京口北固亭懷古']]
+function codex(){return head('诗人典籍')+small('生平和选读据原作与注本。旅途、对白及标作游戏创作的诗为虚构。')+entries.map(([bio,title,lesson,url],i)=>{
+let all=g.history.filter(t=>t.c===i&&!t.shadow&&t.mode!=='alone'&&!(g.phase==='exchange'&&t===g.history.at(-1)))
+return all.length?det(poets[i]+' · '+cities[i],p(bio)+p('《'+title+'》')+p(lesson)+'<a target="_blank" rel="noopener" href="'+url+'">查阅原文或注本 ↗</a>'+p('连续两次相遇都获认可，或完成特别挑战并获认可，可得人物卡。比试胜出另得纪念卡。')+all.map(t=>p('《'+t.v[0]+'》　'+t.feedback)+(t.reply?p(t.reply):'')).join('')):p(cities[i]+' · 一起写过诗后收录')}).join('')+head('我的星图')+names.map((x,j)=>p(x+' → '+paths[j]+'　'+countPath(x)+'/2　'+g.history.filter(t=>t.path===x).map(t=>'《'+t.v[0]+'》').join(' '))).join('')+p('主题　'+g.themes.join('、'))+p('美学　'+g.eyes.join('、'))+small('这里的美学选择包含文学流派与表达实验。诗人教的手法可与它们搭配。')}
+function help(){return head('怎么玩')+p('每年写一首。季节随出行确定，途中停下可以学会写偶遇。第一年直接跟诗人写，再见面就能聊旧作。第五年后再和过去的自己比一次。')+p(labels.join(' → '))+p('每次从候选里选一项，整首可重掷三次。命题会留出必选项。草稿可以改一项，熟悉的感受可以换结尾。')+p('两首诗依同一规则读正文。意象看物象和动作，关联看重现和转折，情感看人和动作，语言看句长，结构看分节与结尾，独创暂看物象并置。超过六行时，按出现次数加分的项目先乘以六除以正文行数，四舍五入后再封顶。总分高者胜，同分平手。')+p('写进刚见到的事物和当时的感受，或试试诗人教的手法，都能得到认可。认可让你学会手法。两次连续相遇获认可或特别挑战获认可，可得人物卡。胜出另有纪念卡。')+p('每年选一颗星，累计两次解锁新表达。解锁不加分。诗集里的私人修改不影响正式作品。')}
+
+function draw(top=true){
+save()
+$('nav').innerHTML=view?B('← 返回游戏',"overlay('')"):B('玩法',"overlay('help')")+(g?.initial&&g.first?B('我的经历',"overlay('bio')"):'')+B('诗集',"overlay('book')")
+if(!view&&g)$('nav').innerHTML+=B('典籍与星图',"overlay('codex')")
+let html=''
+if(view==='codex')html=codex()
+else if(view)html=(view==='help'?help():view==='book'?book():bio()+medals()+head('我的经历')+p('熟悉的感受　'+(g.learned.join('、')||'尚在尝试'))+p('学到的写法　'+(g.styles.join('、')||'尚未学习'))+p('收藏　'+shelf().join('、'))+g.history.map(h=>p(cities[h.c]+' · '+h.season+' · '+h.story+(h.journey?' · '+h.journey+(h.found?'（'+h.found+'）':''):'')+' · '+h.w+'　《'+h.v[0]+'》<br>'+small(h.feedback))).join(''))+B('返回游戏',"overlay('')")
+else if(!g)html=intro()
+else{let i=g.c,t=g.phase,year=Math.min(5,g.history.length+(['exchange','result','collect','swap','end','tree'].includes(t)?0:1))
+let b=birth()
+html=(b?landscape(i,cities[i],'我的来处',true):['town','road','event','meet','travel','tree','end'].includes(t)?landscape(i,t==='travel'?'选择去处':cities[i],year+' / 5　·　'+(14+year)+' 岁',true):small(cities[i]+'　/　'+(g.shadow?'尾声':'第'+year+'年')))+(b||scene()||(t==='dice'?dice():t==='draft'?draft():later()))}
+$('stage').innerHTML=!g&&!view?html:'<article tabindex="-1">'+html+'</article>'
+if(top)window.scrollTo(0,0)}
+draw()
+</script></body></html>

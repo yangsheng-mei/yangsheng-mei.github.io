@@ -22,15 +22,17 @@ lang: zh-CN
 
 [阅读中文原文](family-history-zh.qmd) · [Read in English](family-history.qmd){lang=en hreflang=en}
 
-## 独立游戏
+## 独立游戏 {#poets-journey}
 
-### [诗人的骰子](poets-dice.html)
+### [诗人的旅程](poets-journey.html)
 
-开发中 · 中文文字卡牌游戏
+中文文字游戏 · 试玩版 0.7.1 · 约 15–25 分钟
 
-如果只能再带走一件东西，你会选择秦岭的炊烟，还是故乡的老榆树？我正在尝试用一场五十年的旅行，看看一个人会反复选择哪些意象。
+十五岁那年，你带着六件童年记忆出门。你可以去密州找苏轼，也可以在山阴住上五年。每年写一首诗，最后和过去的自己比一次。
 
-[阅读开发手记 01–21](poets-dice.html#index)
+[开始试玩](poets-journey.html){.btn .btn-primary}　[邮件反馈](mailto:ymei3@student.gsu.edu?subject=Poets%20Journey%200.7.1)
+
+[阅读《诗人的骰子》开发手记 01–21](poets-dice.html#index)
 
 ## MMA {#mma}
 
