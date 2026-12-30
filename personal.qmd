@@ -24,13 +24,13 @@ A family history from Yanmen Pass to Taiyuan, pieced together from household sto
 
 ## Independent game {#poets-journey}
 
-### [The Poet’s Journey](poets-journey.html?v=0.86)
+### [The Poet’s Journey](poets-journey.html?v=0.86.1)
 
-Chinese-language text game · Playtest 0.86 · Fifty Years on the Road
+Chinese-language text game · Playtest 0.86.1 · A Letter by Moonlight
 
-At fifteen, you leave home with six childhood memories. Listen to the Yellow River, talk poetry with Li He at Yanmen Pass, or send a favorite stanza home. Each season for the next fifty years, you decide whether to stay or move on. Every five years, your younger self waits beneath a tree to read what you’ve written.
+At fifteen, you leave home with six childhood memories. If Li Bai asks you to carry a poem to Wang Changling, how many seasons will you keep it safe? Over fifty years, choose where to travel, whom to write with, and which stanza to send home.
 
-[Play in Chinese](poets-journey.html?v=0.86){.btn .btn-primary} · [Send feedback](mailto:ymei3@student.gsu.edu?subject=Poets%20Journey%200.86)
+[Play in Chinese](poets-journey.html?v=0.86.1){.btn .btn-primary} · [Send feedback](mailto:ymei3@student.gsu.edu?subject=Poets%20Journey%200.86.1)
 
 [Read the original design journal for The Poet’s Dice (in Chinese)](poets-dice.html#index)
 
