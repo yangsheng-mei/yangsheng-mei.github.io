@@ -87,6 +87,23 @@ article details summary{color:#3a5953}
 .roads85{margin:16px 0;padding:14px 0;border:none;border-block:1px solid var(--line);background:none}
 .roads85 .choices85{grid-template-columns:repeat(auto-fit,minmax(min(100%,175px),1fr));margin:8px 0}
 .roads85 .choices85 button{margin:0}.roads85 button small{display:block}
+
+dialog.awardLab.folio86{padding:10px;width:min(92vw,405px);max-width:94vw;max-height:91vh;max-height:91dvh;overscroll-behavior:contain;background:#102d31;border:4px double #e6c790;box-shadow:0 22px 60px #07161bb8,inset 0 0 22px #0004;color:#fff3d1}
+.folio86::backdrop{background:#07171de0}
+.folioInner86{background:radial-gradient(ellipse at top,#305559,transparent 73%);border:1px solid #b7965d;position:relative;padding:16px 14px 0}
+.folioInner86:before,.folioInner86:after{content:"";position:absolute;top:5px;width:18px;height:18px;border:3px double #debe80}
+.folioInner86:before{left:5px;border-right:0;border-bottom:0}.folioInner86:after{right:5px;border-left:0;border-bottom:0}
+.folio86 .ribbon86{font:15px/1.6 serif;color:#ffdc96;letter-spacing:.18em}
+.folio86 .who86{font:normal clamp(26px,8vw,39px)/1.45 "Songti SC",serif;letter-spacing:.12em;margin:9px 0 2px;color:#fff4cb}
+.folio86 .era86{display:inline-block;background:#912e20;border:3px double #ffd7ae;color:white;vertical-align:middle;font-size:14px;line-height:1.4;letter-spacing:0;padding:1px 4px}
+.folio86 .scroll86{display:block;width:100%;margin:0 auto -1px}
+.folio86 .ivory86{border-top:3px double #ac8348;border-bottom:3px double #ac8348;background:linear-gradient(95deg,#f3e4bf,#fff6df 55%,#f2e1ba);padding:14px 17px;color:#202f2f;text-align:left}
+.folio86 .ivory86 p{color:#192d2e;font-size:17px;line-height:1.75;margin:0;text-align:left}.big83 .folio86 .ivory86 p{font-size:21px}
+.folio86 .ivory86 small{display:block;color:#80391e;font-size:14px;letter-spacing:.1em;margin-bottom:5px}
+.folio86 .folioInner86 .epilogue86{font-size:16px;color:#fff5de;line-height:1.65;margin:14px 3px}
+.folio86 form{padding:8px 0 14px;background:#102d31}.folio86 form .go{background:#efd498;color:#122e31;border:3px double #634415;min-height:44px;margin:0;letter-spacing:.13em;font-size:17px}
+.folio86 form .go:focus-visible{outline:2px solid #fff5de;outline-offset:2px}
+@media(max-height:530px){.folio86 .scroll86{height:44px}.folio86 .folioInner86{padding-top:9px}.folio86 form{position:static}}
 </style></head>
 <body><main><header><strong><span class="seal">旅</span>诗人的旅程</strong><nav id="nav"></nav></header><div id="stage"><section><h2>诗人的旅程</h2><p>若书页迟迟没有展开，请在 Safari 或 Chrome 中打开。</p></section></div><footer><span id="save"></span><span>诗人的旅程　/　0.86　 <button onclick="resetGame()">重新开始</button></span><span><a href="personal-zh.html#poets-journey">返回主页</a>　<a href="mailto:ymei3@student.gsu.edu?subject=Poets%20Journey%200.86">试玩反馈</a></span></footer></main>
 <script>
@@ -345,7 +362,7 @@ if(g.phase==='town'){
  '<section class="other85">'+small('另择去处')+(f?enter:'')+around85()+seaButton()+detours()+B(g.quiet86?'静默一季 · 已存一次重掷':'静默一季 · 下次多一次重掷','rest85()')+'</section>'}
 
 if(g.phase==='event')return head(e[0])+p(e[1])+sourceNote83(e[0])+(!g.visit?det('再看一会儿',p(closer[i])):'')+p('你先注意到了什么？')+cards(unique([e[2],g.sky85,...group(i),...(g.found?[g.found]:[])]),x=>btn(x,items[x].d,"observation('"+x+"')"))
-if(g.phase==='meet')return head((g.now85?.name===n?'接着聊 · ':h?'再见':'遇见')+n)+(g.friends85?.[n]?small('曾共读《'+(g.reads85.filter(r=>r.name===n).at(-1)?.title||g.history.filter(v=>v.to85===n).at(-1)?.v[0]||'旧稿')+'》 · '+(g.friends85[n]===1?'相识':'熟人')):'')+p(g.now85?.name===n?'「方才读《'+g.now85.title+'》，你说，『'+g.now85.a+'』。现在看见'+g.seen+'，还想这样写吗？」':h?.chosen85?'「上回你挑的那一节，我还记得。『'+h.chosen85.join('／')+'』。如今再读，你还喜欢它吗？」':h?.intent20?'「你上次说，『'+h.intent20+'』后来在路上，有没有改主意？」':h?'「上次你写过，'+h.line+'。'+(h.answer?'我记得当时你说，'+h.answer+'。':'')+'今天想从哪儿写起？」':g.visit?n+'在街边认出了你。「这回又看见什么了？说来听听。」':events[i][2])+note('你留意到'+g.seen+'，感到'+g.eventFeel+'。'+(g.newLearn?'你已经熟悉这种感受。掷骰时可以主动选它。':''))+(g.friends85?.[n]?small('曾共读《'+(g.reads85.filter(r=>r.name===n).at(-1)?.title||g.history.filter(v=>v.to85===n).at(-1)?.v[0]||'旧稿')+'》 · '+(g.friends85[n]===1?'相识':'熟人')):'')+p(g.now85?.name===n?'你把刚才的见闻讲给'+n+'听。':h||g.visit?'你说起'+g.seen+'。'+n+'听完，往长凳里边挪了挪，给你让出一个位置。':'「'+events[i][3]+'」')+(g.cityGain?small('这次记下了「'+g.cityGain+'」。'):'')+actions(B('一起写诗 · 留下作品',"phase('modes')"),h?B(i===16?'和她聊聊':'和他聊聊',"phase('talk')"):small('一起写过诗，重逢时可以翻旧稿。'))+visitor83()+offers85()+visit85()
+if(g.phase==='meet')return head((g.now85?.name===n?'接着聊 · ':h?'再见':'遇见')+n)+(g.friends85?.[n]?small('曾共读《'+(g.reads85.filter(r=>r.name===n).at(-1)?.title||g.history.filter(v=>v.to85===n).at(-1)?.v[0]||'旧稿')+'》 · '+(g.friends85[n]===1?'相识':'熟人')):'')+p(g.now85?.name===n?'「方才读《'+g.now85.title+'》，你说，『'+g.now85.a+'』。现在看见'+g.seen+'，还想这样写吗？」':h?.chosen85?'「上回你挑的那一节，我还记得。『'+h.chosen85.join('／')+'』。如今再读，你还喜欢它吗？」':h?.intent20?'「你上次说，『'+h.intent20+'』后来在路上，有没有改主意？」':h?'「上次你写过，'+h.line+'。'+(h.answer?'我记得当时你说，'+h.answer+'。':'')+'今天想从哪儿写起？」':g.visit?n+'在街边认出了你。「这回又看见什么了？说来听听。」':events[i][2])+note('你留意到'+g.seen+'，感到'+g.eventFeel+'。'+(g.newLearn?'你认出了这种感受。':''))+(g.friends85?.[n]?small('曾共读《'+(g.reads85.filter(r=>r.name===n).at(-1)?.title||g.history.filter(v=>v.to85===n).at(-1)?.v[0]||'旧稿')+'》 · '+(g.friends85[n]===1?'相识':'熟人')):'')+p(g.now85?.name===n?'你把刚才的见闻讲给'+n+'听。':h||g.visit?'你说起'+g.seen+'。'+n+'听完，往长凳里边挪了挪，给你让出一个位置。':'「'+events[i][3]+'」')+(g.cityGain?small('这次记下了「'+g.cityGain+'」。'):'')+actions(B('一起写诗 · 留下作品',"phase('modes')"),h?B(i===16?'和她聊聊':'和他聊聊',"phase('talk')"):small('一起写过诗，重逢时可以翻旧稿。'))+visitor83()+offers85()+visit85()
 if(g.phase==='talk')return talk82()
 
 
@@ -400,7 +417,7 @@ Object.assign(g,{verseChoice85:[0,0],kept85:0,privateRead:null,title83:{},faces:
 g.trial20??={4:[],5:sample(Object.keys(eyes).filter(x=>!known(x)),4)};roll84()}
 function pools(k){if(k<2)return g.allude?lore:unique([g.sky85,...g.bag,...[g.laneGift,g.visitGift,g.townItem].filter(x=>items[x]),...(g.beach?[g.beach]:[]),...group(g.c),...here(),...(g.required?[g.required]:[])])
 if(k===2)return g.themes
-if(k===5)return unique([...g.eyes,...(g.trial20?.[5]||[]),...g.history.filter(h=>!h.shadow&&times84(5,h.a[5])>=2).map(h=>h.a[5])])
+if(k===5)return unique([...g.eyes,...(g.trial20?.[5]||[]),...g.history.filter(h=>!h.shadow&&level86(5,h.a[5])===3).map(h=>h.a[5])])
 if(k===3)return feelings
 return unique([...styles.slice(0,6),...g.styles,...(g.allude?['用典']:[])])}
 function roll84(){view='';g.phase='dice';if(locked(g.a.length)){if(g.a.length===5)seeLens86([locked(5)]);draw()}else{deal();window.scrollTo(0,0)}}
@@ -418,6 +435,9 @@ if(k===2&&!old.length){push(g.memory&&themes[g.memory[0]]?g.memory[0]:null);push
 if(k===3&&!old.length)push(g.eventFeel)
 if(k===4&&!old.length){push(g.skill85);push(g.memory?.[0]);push(g.laneGift);push(g.visitGift);push(g.seaSkill);push(g.townStyle);if(!g.shadow&&g.bonds[g.c]?.year===year85())push(g.bonds[g.c].skill);if(g.allude)push('用典');else if(!g.history.length)push('白描')}
 if(!old.length&&k===5)from(g.eyes);if(!old.length&&k>=4)from(g.trial20?.[k]||[]);if(!old.length&&g.memory&&!g.found&&k===4)push(g.memory[0]);while(a.length<Math.min(q.length,3))from(q)
+if(k!==4){
+ let spare=q.filter(x=>!a.includes(x)&&(level86(k,x)===2||(old.length&&level86(k,x)===1)))
+ if(spare.length)a.push(sample(spare,1)[0])}
 if(old.length){g.rerolls--;g.passed.push(...old.filter(x=>!a.includes(x)))}
 if(k===5)seeLens86(a);g.faces=a.map(x=>x===g.pin?g.faces[old.indexOf(x)]:Math.floor(Math.random()*6));g.roll=a;g.pin=null;g.expanded=false;draw(false)}
 function pick(x){let k=g.a.length;if(g.phase!=='dice'||(locked(k)?x!==locked(k):!g.roll||!g.roll.includes(x)&&!familiar82(k).includes(x)))return;g.passed.push(...(g.roll||[]).filter(y=>y!==x));g.a.push(x);g.pin=null;g.expanded=false;g.roll=null
@@ -435,7 +455,7 @@ function dice(){let k=g.a.length,L=locked(k),a=g.roll,t=g.allude&&k<2?['主要�
 let html=small((['special','joint'].includes(g.mode)?folios[g.c][2]:modeNames[g.mode])+' · '+(g.shadow?'过去的你':poets[g.commission85?.host??g.c]))+(k?'':p(task()))+(!k?(g.shadow||g.mode==='alone'?'':(g.mode==='free'||g.mode==='special'&&!noDuel()?small('本场难度　'+(difficulty())):'')):'')+progress()+head('第'+(k+1)+'次 · '+t)
 if(L)return html+(k===5?note(lensNote86(L)):'')+note('这次由题目确定，不用掷骰。')+go('使用「'+L+'」',"pick('"+L+"')")
 html+=p(g.allude&&k<2?'选一个故事，看看它能不能替你说出想说的话。':tips[k])
-if(!a)return html+actions(go('掷骰，看看有哪些选择','deal()'),!k&&!g.now85&&g.history.length?B(g.shadow?'回到树下':'重新选题',g.shadow?"phase('tree')":"phase('modes')"):'')+small('落笔后不能回退。意象用过两首或写法练到三阶，往后可在候选之外选用。这首诗还可以重掷'+g.rerolls+'次。')+(k===0?guide():'')
+if(!a)return html+actions(go('掷骰，看看有哪些选择','deal()'),!k&&!g.now85&&g.history.length?B(g.shadow?'回到树下':'重新选题',g.shadow?"phase('tree')":"phase('modes')"):'')+small('落笔后不能回退。练到三阶，便能从骰面以外选用。这首诗还可以重掷'+g.rerolls+'次。')+(k===0?guide():'')
 let extra=familiar82(k)
 html+='<div class="deal">'+cards(a,(x,j)=>btn('<span class="dice">'+'⚀⚁⚂⚃⚄⚅'[g.faces[j]]+'</span>'+x,desc(x,k),"pick('"+x+"')"))+'</div>'
 if(k===5&&a.some(x=>!g.newLens86?.includes(x)))html+=det('再看美学小注',a.filter(x=>!g.newLens86?.includes(x)).map(x=>p(x+'　'+lensNote86(x))).join(''))
@@ -529,7 +549,7 @@ let familiarBefore=g.learned.includes(a[3]);emotion(a[3])
 let h={hostIndex85:host,job85:g.commission85?.id,count85:g.history.filter(t=>t.w===w&&!t.shadow&&t.mode!=="alone").length,chosen85:g.kept85?stanzas(v,true,g.mode==="coop")[g.kept85-1]:null,chosenIndex85:g.kept85||0,turn85:g.turn,term85:g.term85,date85:day85(),festItem85:g.festItem85,personItem85:g.person85?outings85[g.outing85]?.x:null,visit85:g.insight85,answerTree:g.treeAnswer,visitor:!!g.visitGift,renamed:!!g.title83?.value&&g.title83.value!==g.title83.base,privateRead:g.privateRead,roadName:g.route?leg84(g.prev,g.c):'',cityGain:g.cityGain,caption:g.commission85?.title||headings82(),kind:g.mode==='joint'?'joint':isPair()?'lesson':g.mode==='special'&&duet?'chance':'',carried:g.bag.slice(),origin:epochs[g.era][0]+" · "+life081()[0],memory:g.memory,offers:cmp>0&&!g.shadow?sample(library08.filter(x=>eyes[x]&&!known(x)),3):[],own,other,prize,c:i,story:g.story[0],season:seasons[g.season],route:g.route,found:g.found,answer:g.answer,journey:g.road?.[0],a,v,b,enemy,line,w,result,why,feedback,liked,card,gift,mode:duet&&g.mode!=='reply'&&g.mode!=='alone'?'coop':g.mode,task:task(),year:year85(),shadow:g.shadow,first:g.first,home:g.home,kid:g.kid,seen:g.seen,eventFeel:g.eventFeel,learn:!familiarBefore&&g.learned.includes(a[3]),passed:unique(g.passed).filter(x=>items[x]&&!a.includes(x)),id:Date.now()+'-'+Math.random(),variant:g.variant}
 if(!h.shadow&&g.ford&&g.c===g.home&&g.prev!==g.c&&!mulan83())g.ford.returned=true;g.history.push(h);db.book.push(h);phase(g.shadow||g.mode==='alone'?'result':'exchange')}
 function result(h){let duel=!['coop','reply','alone'].includes(h.mode)
-return small((h.shadow?'第'+h.year+'年 · 树下':cities[h.c]+' · 第'+h.year+'年')+'　'+(h.caption||modeNames[h.mode]))+p([h.term85!=null?terms85[h.term85]:h.season,h.visit85,h.journey,h.story].filter(Boolean).join(' · '))+p(h.task)+verse(h.v,h.kind==='chance'?('偶遇 · '+h.w):h.mode==='coop'?h.w+'与你':'你的作品',h.line)+chips(h.a)+(h.privateRead?note(h.privateRead):'')+(h.letter?note('寄给'+(h.to85||'家里')+' · '+h.letter)+(h.return85?said85(h.to85,h.return85):''):'')+sourceNote83(h.journey)+sourceNote83(h.story)+(['coop','alone'].includes(h.mode)?'':verse(h.enemy,h.w+(h.enemy[0]===classic[0]?' · 原作':' · 游戏创作')))+head(h.result)+(duel?section(h.why):'')+note((h.liked?'<b>'+h.w+'认可了你的诗</b>':h.w)+p(h.feedback))+(h.gift?section('学会了「'+h.gift+'」。'+explain[styles.indexOf(h.gift)]+'已加入写法骰池。'):'')+(h.card?section('获得人物卡 · '+h.card+'。你可以在诗集查看这次相遇。'):'')+(h.learn?p('你越来越熟悉「'+h.a[3]+'」。下次掷骰时可以直接选择。'):'')}
+return small((h.shadow?'第'+h.year+'年 · 树下':cities[h.c]+' · 第'+h.year+'年')+'　'+(h.caption||modeNames[h.mode]))+p([h.term85!=null?terms85[h.term85]:h.season,h.visit85,h.journey,h.story].filter(Boolean).join(' · '))+p(h.task)+verse(h.v,h.kind==='chance'?('偶遇 · '+h.w):h.mode==='coop'?h.w+'与你':'你的作品',h.line)+chips(h.a)+(h.privateRead?note(h.privateRead):'')+(h.letter?note('寄给'+(h.to85||'家里')+' · '+h.letter)+(h.return85?said85(h.to85,h.return85):''):'')+sourceNote83(h.journey)+sourceNote83(h.story)+(['coop','alone'].includes(h.mode)?'':verse(h.enemy,h.w+(h.enemy[0]===classic[0]?' · 原作':' · 游戏创作')))+head(h.result)+(duel?section(h.why):'')+note((h.liked?'<b>'+h.w+'认可了你的诗</b>':h.w)+p(h.feedback))+(h.gift?section('学会了「'+h.gift+'」。'+explain[styles.indexOf(h.gift)]+'已加入写法骰池。'):'')+(h.card?section('获得人物卡 · '+h.card+'。你可以在诗集查看这次相遇。'):'')+(h.learn?p('你越来越熟悉「'+h.a[3]+'」。'):'')}
 function shelf(){return unique([...g.known,...g.bag])}
 function storeItem(x){if(g.phase!=="collect"||!items[x]||shelf().includes(x))return;g.known=unique([...shelf(),x]);if(due85()){goOn();return}g.swap=x;phase('swap')}
 function changeBag(k){if(k!==-1&&(g.phase!=="swap"||!g.swap||!g.bag[k]))return;if(k!==-1&&g.turn<200){g.known=shelf();g.dropped??=g.bag[k];if(g.swap===g.dropped)g.retrieved=true;g.bag[k]=g.swap;}goOn()}
@@ -538,14 +558,14 @@ function later(){let h=g.history.at(-1),n=g.history.length
 switch(g.phase){
 case 'exchange':return exchange(h)
 case 'result':return sky(h)+study(h)+progress84(h)+(h.shadow||h.path||!h.offers?.length?actions(go(h.shadow?'整理行囊':'挑一样东西带走',h.shadow?"leaveTree83()":"phase('collect')"),B('查看诗集',"overlay('book')")):'')
-case 'collect':{let all=unique([...group(g.c),...here(),...(g.required?[g.required]:[]),...(g.allude?h.a.slice(0,2):[])]).filter(x=>!shelf().includes(x));return (!h.decided&&g.turn<199&&(g.c!==g.home||penPals85(h).length)?B('先寄一节诗','composeMail86()'):h.letter?note('已寄给'+h.to85):'')+head('你想记住什么？')+(due85()?note('这件东西会放进收藏，树下写完诗再自由整理。'):'')+p('选一样放进收藏。离开'+where()+'后，把它带在身上就能继续用。胜负不影响这次选择。')+cards(all,x=>btn(x,items[x].d,"storeItem('"+x+"')"))+(head('或空手离开，专练一项')+cards([3,4,5],k=>btn(h.a[k],'熟练度 +1 · '+(k===3?'感受':k===4?'写法':'美学'),'practice84('+k+')')))}
+case 'collect':{let all=unique([...group(g.c),...here(),...(g.required?[g.required]:[]),...(g.allude?h.a.slice(0,2):[])]).filter(x=>!shelf().includes(x));return (!h.decided&&g.turn<199&&(g.c!==g.home||penPals85(h).length)?B('先寄一节诗','composeMail86()'):h.letter?note('已寄给'+h.to85):'')+head('你想记住什么？')+(due85()?note('这件东西会放进收藏，树下写完诗再自由整理。'):'')+p('选一样放进收藏。离开'+where()+'后，把它带在身上就能继续用。胜负不影响这次选择。')+cards(all,x=>btn(x,items[x].d,"storeItem('"+x+"')"))+(head('或空手离开，专练一项')+cards([3,4,5],k=>btn(h.a[k],level86(k,h.a[k])===3?'已精通 · 温习':training85(k,h.a[k])+' · 专练 +1','practice84('+k+')')))}
 case 'swap':return head('已经收藏了'+g.swap)+p('你可以带六样。要把哪一样留在收藏里？')+cards(g.bag,(x,i)=>btn('换下'+x,items[x].d,'changeBag('+i+')'))+go('暂时不换','changeBag(-1)')
 case 'tree':return wind83();case 'reflect':return reflect83();case 'repack':return repack83()
 case 'end':return end85()}
 
 }
 
-function book(){if(g?.phase==='exchange')return head('先读完彼此的诗，再打开诗集。');return head('我的诗集')+duelLedger85()+fullMark()+p('胜局纪念卡')+chips(unique(db.book.map(h=>h.prize).filter(Boolean)))+p('人物卡　'+(db.cards.length?db.cards.join('、'):'还没有获得。'))+actions(B('导出全部作品 TXT','download()', '',!db.book.length))+(!db.book.length?p('完成第一首诗后，你可以在这里重读、收藏或改写。'):'')+db.book.map((h,j)=>det((h.star?'★ ':'')+(h.shadow?'树下 · 第'+h.year+'年':'第'+h.year+'年')+'　《'+h.v[0]+'》 · '+h.w,small(cities[h.home]+' · '+(h.origin||childhood[h.kid][0])+'　看到'+h.seen+'，你感到'+h.eventFeel+'。')+result(h)+sky(h,true)+'<button id="star'+j+'" onclick="bookmark82('+j+')">'+(h.star?'★ 已收藏':'☆ 收藏')+'</button>'+p('亲手改稿 · 私人副本自动保存，正式作品与成绩保留。')+'<textarea aria-label="私人改稿" rows="9" oninput="db.book['+j+'].note=this.value;save()">'+esc(h.note??h.v.slice(1).join('\n'))+'</textarea>')).reverse().join('')}
+function book(){if(g?.phase==='exchange')return head('先读完彼此的诗，再打开诗集。');return head('我的诗集')+duelLedger85()+fullMark()+p('胜局纪念卡')+chips(unique(db.book.map(h=>h.prize).filter(Boolean)))+cardAlbum86()+actions(B('导出全部作品 TXT','download()', '',!db.book.length))+(!db.book.length?p('完成第一首诗后，你可以在这里重读、收藏或改写。'):'')+db.book.map((h,j)=>det((h.star?'★ ':'')+(h.shadow?'树下 · 第'+h.year+'年':'第'+h.year+'年')+'　《'+h.v[0]+'》 · '+h.w,small(cities[h.home]+' · '+(h.origin||childhood[h.kid][0])+'　看到'+h.seen+'，你感到'+h.eventFeel+'。')+result(h)+sky(h,true)+'<button id="star'+j+'" onclick="bookmark82('+j+')">'+(h.star?'★ 已收藏':'☆ 收藏')+'</button>'+p('亲手改稿 · 私人副本自动保存，正式作品与成绩保留。')+'<textarea aria-label="私人改稿" rows="9" oninput="db.book['+j+'].note=this.value;save()">'+esc(h.note??h.v.slice(1).join('\n'))+'</textarea>')).reverse().join('')}
 function duelLedger85(){let rows=db.book.filter(h=>h.other&&h.own&&!h.shadow&&!(g?.phase==='exchange'&&g.history.at(-1)?.id===h.id))
  function line(name,r){let ties=r.filter(h=>h.result==='平手').length,wins=r.filter(h=>h.result==='你赢了').length;return r.length?p(name+'　'+wins+' 胜 · '+ties+' 平 · '+(r.length-ties-wins)+' 负　平局 '+(ties*100/r.length).toFixed(1)+'%'):''}
  return rows.length?det('历次对写 · '+rows.length+' 场',line('全部',rows)+line('最近十场',rows.slice(-10))+line('自由',rows.filter(h=>h.mode==='free'))+line('同题',rows.filter(h=>h.mode==='same'))+unique(rows.map(h=>h.w)).map(w=>line(w,rows.filter(h=>h.w===w))).join('')):''}
@@ -591,7 +611,7 @@ let verdict=b?(gap.every(d=>!d)?'六项都相同。':(lead>=0?'你的「'+names[
 let map='<svg viewBox="0 0 360 324" role="img" aria-label="六项评诗星图" style="display:block;width:100%;max-width:450px;margin:auto;background:#102d39;border-radius:18px">'+
 Array.from({length:85},(_,j)=>'<circle cx="'+(j*97%360)+'" cy="'+(j*j*13%324)+'" r=".8" fill="#aac3c6" opacity=".48"/>').join('')+'<polygon points="'+points.join(' ')+'" stroke="#739599" fill="none"/>'+
 points.map(([x,y],j)=>'<g transform="translate('+x+' '+y+')" text-anchor="middle" fill="#ffebbc"><circle r="'+(11*a.raw[j]/caps[j])+'" opacity=".2"/><path d="M0 -10L2 -2L9 0L2 2L0 10L-2 2L-9 0L-2 -2Z"/><text y="-16" font-size="14">'+names[j]+'</text><text y="28" font-size="15">'+a.raw[j]+(b?' / '+b.raw[j]:'')+'</text></g>').join('')+'<text x="180" y="151" font-size="31" fill="#fff1d6" text-anchor="middle">'+a.total+(b?' : '+b.total:'')+'</text><text x="180" y="179" font-size="14" fill="#bed3d1" text-anchor="middle">'+(b?'你　·　'+h.w:'作品总分')+'</text></svg>'
-return (h.reply?p(h.reply):'')+head('祖先读诗 · '+h.result)+small('只有你能看见这份评判。'+(b?'左边是你，右边是'+h.w+'。':'本次只读一首。'))+map+(verdict?p('祖先的批注　'+verdict):'')+(h.prize?note('胜局纪念卡　'+h.prize):'')+(archive?'':note(h.feedback)+(h.liked?p(h.w+'欣赏你的诗。'):'')+(h.gift?p('学会手法「'+h.gift+'」。'):'')+(h.card?p('获得人物卡 · '+h.card):'')+(h.learn?p('熟悉了「'+h.a[3]+'」，掷骰时可直接选择。'):'')+det('重读作品',verse(h.v)+(b?verse(h.enemy,h.w):'')))+p('展开每项查看依据。超过六行时，计次加分乘以 6 ÷ 非空行数，四舍五入再封顶。离线规则只能识别部分字词和句式，无法判断一首诗真正有多新。')+names.map((x,j)=>det(x+'　'+a.raw[j]+(b?' / '+b.raw[j]:'')+'　· 满分 '+caps[j],small('起分 '+[9,7,10,12,8,8][j]+'。'+a.reasons[j])+p('你　'+a.evidence[j])+(b?p(h.w+'　'+b.evidence[j]):''))).join('')+(h.path?p('这一年点亮了「'+h.path+'」。'):'')}
+return (h.reply?p(h.reply):'')+head('祖先读诗 · '+h.result)+small('只有你能看见这份评判。'+(b?'左边是你，右边是'+h.w+'。':'本次只读一首。'))+map+(verdict?p('祖先的批注　'+verdict):'')+(h.prize?note('胜局纪念卡　'+h.prize):'')+(archive?'':note(h.feedback)+(h.liked?p(h.w+'欣赏你的诗。'):'')+(h.gift?p('学会手法「'+h.gift+'」。'):'')+(h.card?p('获得人物卡 · '+h.card):'')+(h.learn?p('熟悉了「'+h.a[3]+'」。'):'')+det('重读作品',verse(h.v)+(b?verse(h.enemy,h.w):'')))+p('展开每项查看依据。超过六行时，计次加分乘以 6 ÷ 非空行数，四舍五入再封顶。离线规则只能识别部分字词和句式，无法判断一首诗真正有多新。')+names.map((x,j)=>det(x+'　'+a.raw[j]+(b?' / '+b.raw[j]:'')+'　· 满分 '+caps[j],small('起分 '+[9,7,10,12,8,8][j]+'。'+a.reasons[j])+p('你　'+a.evidence[j])+(b?p(h.w+'　'+b.evidence[j]):''))).join('')+(h.path?p('这一年点亮了「'+h.path+'」。'):'')}
 
 const entries=[
 ['金代诗人。赴并州应试途中，他听捕雁人讲起一对雁，把它们葬在汾水边。','摸鱼儿·雁丘词','读小序，再读「只影向谁去」。前面听来的故事，到了这里成了向一只雁提出的问题。把你诗里的一句陈述改成问句试试。','https://zh.wikisource.org/zh-hans/摸魚兒_(元好問)'],
@@ -731,7 +751,7 @@ function studyHome85(order,id){
  let h=g.history.find(v=>v.id===id)
  if(!h)return ''
  let k=order.find(k=>times84(k,h.a[k])<cap85(k));if(k==null)return ''
- let x=h.a[k];g.practice84??={};g.practice84[x]=(g.practice84[x]||0)+1;masterOne85(k,x,h);return x}
+ let x=h.a[k];train86(k,x);masterOne85(k,x,h);return x}
 function replyHome85(){
  let a=g.call85;if(g.phase!=='town'||!a||a.state!=='waiting'||g.c===g.home)return
  a.state='letter';a.return=g.turn;a.skill=studyHome85([3],a.id);if(!a.skill){addTopic85('重逢')}draw(false)}
@@ -1579,11 +1599,14 @@ function woven(v){let i=g.c,b=g.bonds[i]
  if(jointLines[i]&&i!==38){let [first,last]=jointLines[i][b.n-4];v.splice(1,0,'「'+first+'」','');let j=v.lastIndexOf('');v.splice(j>3?j:v.length,0,'','「'+last+'」')}
  else if([4,8].includes(i))v.splice(1,0,i===4?(b.n===4?'在底片上，手心比伞还暗':'相框以外，有人又喊了一次靠近些'):(b.n===4?'纸上的霉味先认出了这条街':'我照着一封旧信走进新街'),'')
  return v}
-function times84(k,x){return (g.practice84?.[x]||0)+g.history.filter(h=>!h.shadow&&(k<2?h.a.slice(0,2).includes(x):h.a[k]===x)).length}
-function familiar82(k){return options(k).filter(x=>k===3&&g.learned.includes(x)||[0,1,2,3,4,5].includes(k)&&times84(k,x)>=(k===4?3:2))}
+function level86(k,x){let n=times84(k,x);return n>=6?3:n>=3?2:n?1:0}
+function practiceKey86(k,x){return (k<2?0:k)+'|'+x}
+function train86(k,x){let key=practiceKey86(k,x);g.practice84??={};if(times84(k,x)<6)g.practice84[key]=(g.practice84[key]||0)+1}
+function times84(k,x){return Math.min(6,(g.practice84?.[practiceKey86(k,x)]||0)+(g.practice84?.[x]||0)+g.history.filter(h=>!h.shadow&&(k<2?h.a.slice(0,2).includes(x):h.a[k]===x)).length)}
+function familiar82(k){return options(k).filter(x=>level86(k,x)===3)}
 function practice84(k){
  let h=g.history.at(-1);if(g.phase!=='collect'||h.practice||![3,4,5].includes(k))return
- let x=h.a[k];g.practice84??={};g.practice84[x]=(g.practice84[x]||0)+1
+ let x=h.a[k];train86(k,x)
  record(h,{practice:x});if(k===5&&!g.eyes.includes(x))g.eyes.push(x)
  masterOne85(k,x,h)
  g.practiceLine='你把这一节又读了一遍。'+training85(k,x);changeBag(-1)}
@@ -1608,10 +1631,10 @@ function stamp82(x,record){
  let data={text:street[m.c]+'　·　'+(m.shadow?'树下':'第'+m.year+'年 · '+(m.date85||holiday85()?.festival||terms85[m.term85??g.term85]||''))+(m.v?'　《'+m.v[0]+'》':''),id:m.id}
  g.marks[x]=data;db.marks[x]??=data}
 const seals85={心碎:'断肠',怀念:'故人入梦',欢喜:'眉上春风',不舍:'折柳千回',自在:'一身轻',悲愤:'击碎唾壶',孤独:'独坐敬亭',乡愁:'莼鲈之思',牵挂:'临行密密缝',哀伤:'泪沾青衫',好奇:'问到天明',敬畏:'仰之弥高',怅惘:'此情可待',白描:'素笔传神',七言:'七字成章',写给你:'见字如面',叙事:'娓娓道来',托物:'寸物寄心',今昔对照:'今昔之感',通感:'听见颜色',以乐写哀:'满座独悲',用典:'腹有诗书',留白:'无字处',离别:'长亭又别',故乡:'故园深处',雁门关:'关山几度',辽阔:'天地入怀',赠友:'千尺桃花',浪漫主义:'揽月入怀',现实主义:'人间烟火',极简主义:'惜墨如金',孤雁:'只影千山',蜡烛:'秉烛夜游',小窗:'明月照窗'}
-function cap85(k){return k===4?3:2}
+function cap85(k){return 6}
 function seal85(k,x){return seals85[x]||['物候','物候','题中意','心上事','笔下功','自成一格'][k]+' · '+x}
 function masterOne85(k,x,h){
- if(!x||times84(k,x)<cap85(k))return
+ if(!x||level86(k,x)!==3)return
  let key=(k<2?0:k)+'|'+x,name=seal85(k,x)
  if(g.master85?.[key])return
  ;(g.master85??={})[key]=name
@@ -1986,7 +2009,7 @@ function gains(){
  track('获得 · 美学',g.eyes,info)
  track('获得 · 意象',g.known,x=>items[x]?.m)
  track('获得 · 主题',g.themes,x=>themes[x]?.[0])
- track('熟悉的感受',g.learned,x=>'以后写诗，你可以主动选「'+x+'」。')
+ track('熟悉的感受',g.learned,x=>'你又一次感到了「'+x+'」。')
  track('恭喜获得人物卡',db.cards,x=>x+'收起了你的手稿。你们的相遇已记入典籍。')
  track('恭喜解锁人生印记',Object.keys(g.marks),x=>g.marks[x].master85||badges82[x]||g.marks[x].text)
  if(g.phase==='result'){let h=g.history.at(-1);if(h?.prize&&g.lastWin!==h.id){g.lastWin=h.id;rows.push(['胜局纪念卡',h.prize,'已收入诗集'])}}
@@ -1999,12 +2022,28 @@ function gains(){
 
 
 
+
+function poetFolio86(i,fresh,more){
+ const name=poets[i],north=[0,10,20,21,24,39,40].includes(i)
+ const scene='<svg class="scroll86" viewBox="0 0 340 85" aria-hidden="true">'+
+ '<circle cx="244" cy="34" r="24" fill="#f7dc9d"/><circle cx="244" cy="34" r="29" fill="none" stroke="#e5cb903d"/>'+
+ '<path d="M7 24h66q19-3 5-7H53m63 14h59m39 4h50m-29 6h88" stroke="#ffebbb" stroke-width=".9" opacity=".62" fill="none"/>'+
+ '<path d="M0 60L30 39 45 46 81 21 112 47 125 38 157 58 195 39 220 50 256 36 292 53 319 30 340 45V85H0Z" fill="#618884" stroke="#ddbd7c"/>'+
+ '<path d="M0 69L45 51 81 58 98 48 147 71 182 57 213 67 265 50 282 54 330 42 340 46V85H0Z" fill="#34585a" stroke="#90aaa0"/>'+
+ (north?'<path d="M0 65L39 58 74 64 108 50V33H115V37H123V33H131V37H139V33H146V51L204 77 272 68 340 52V85H0Z" fill="#152f35" stroke="#ebce89"/><path d="M126 33V9l22 5 -22 4" stroke="#dfaf70" fill="#c0643a"/><path d="M124 56v-8q3-6 6 0v8" fill="#edbb70"/>':'<path d="M0 71Q70 54 124 72T340 60V85H0Z" fill="#1d4044" stroke="#eed490"/><path d="M60 75h60l-7 4H69ZM89 73V40Q84 57 70 71Z" fill="#ffe6a5"/>')+
+ '<path d="M174 19q5-2 9 3q3-6 10-6m-29 10q4-1 6 3q2-4 6-4" fill="none" stroke="#f9de98"/></svg>'
+ return '<div class="folioInner86"><div class="ribbon86">◇　'+(fresh?'恭喜获得人物卡':'诗友珍藏')+'　◇</div><h2 class="who86">'+name+' <span class="era86">'+erasPoet85[i]+'</span></h2>'+scene+
+ '<div class="ivory86"><small>笔下风物　·　'+street[i]+'</small>'+p(writers20[i][1])+'</div>'+
+ '<p class="epilogue86">'+(fresh?name+'收下了你的手稿。<br>这场相逢，已收入你的诗集。':writers20[i][0])+'</p><form method="dialog"><button class="go" autofocus>'+(more?'下一张':fresh?'收好':'合上')+'</button></form></div>'}
+function revisitCard86(i){if(db.cards.includes(poets[i]))popLab([['诗友珍藏',poets[i],'']])}
+function cardAlbum86(){return head('人物卡')+(db.cards.length?actions(...db.cards.map(name=>B(name,'revisitCard86('+poets.indexOf(name)+')'))):small('还没有获得。'))}
 function popLab(rows){
  if(!rows.length)return
  let d=document.createElement('dialog'),[k,x,s]=rows[0]
  d.className='awardLab';d.setAttribute('aria-label',k+' · '+x)
  let i=poets.indexOf(x),card=k==='恭喜获得人物卡'
- d.innerHTML='<div class="labStar" aria-hidden="true">·　✦　·</div><div class="awardRow">'+small(k==='初遇'?'诗路初遇　／　'+street[g.c]:k)+head(x)+p(s||'')+(card&&i>=0?note(writers20[i][1]):'')+'</div><form method="dialog"><button class="go" autofocus>'+(k==='初遇'?'相见':rows.length>1?'下一张':'收好')+'</button></form>'
+ if((card||k==='诗友珍藏')&&i>=0){d.className+=' folio86';d.innerHTML=poetFolio86(i,card,rows.length>1)}
+ else d.innerHTML='<div class="labStar"  aria-hidden="true">·　✦　·</div><div class="awardRow">'+small(k==='初遇'?'诗路初遇　／　'+street[g.c]:k)+head(x)+p(s||'')+'</div><form method="dialog"><button class="go" autofocus>'+(k==='初遇'?'相见':rows.length>1?'下一张':'收好')+'</button></form>'
  d.onclose=()=>{d.remove();popLab(rows.slice(1))};document.body.appendChild(d);d.showModal()}
 
 
@@ -2469,7 +2508,10 @@ function teaching84(){
  if(![3,38].includes(g.c))return ''
  let n=g.c===3
  return head(n?'李白 · 叠起蜀道':'李商隐 · 错认一声')+p(n?'「蚕丛和鱼凫，两位古蜀王。你看，一条山路写下去，竟能走回开国以前。把你脚下这几级石阶，也往远处写一写。」':'「你听见杜鹃，先想到春天，还是那位不肯走的蜀王？若两个意思都在，先别替我选。」')+read84(n?'蜀道难':'锦瑟')}
-function progress84(h){return h.shadow?'':det('这一季的练习',[0,1,2,3,4,5].map(k=>p(training85(k,h.a[k]))).join(''))}
+function progress84(h){
+ if(h.shadow)return ''
+ let raised=h.a.map((x,k)=>({x,k,n:times84(k,x)})).filter(t=>t.n===3||t.n===1&&t.k===4)
+ return (raised.length?small(raised.map(({k,x})=>training85(k,x)).join('<br>')):'')+det('这一季的练习',h.a.map((x,k)=>p(training85(k,x))).join(''))}
 
 function overview84(c,j){
  let main=c==null?[]:[g.home,...g.log85.map(t=>t.c)],route=c==null||c===j?[]:guideRoute(c,j)
@@ -2610,7 +2652,7 @@ function grouped20(arr,render){
  let groups={}
  for(let x of arr)(groups[sections20[x]||'常用']??=[]).push(x)
  return Object.entries(groups).map(([k,list])=>det(k+' · '+list.length,render(list))).join('')}
-function languageGuide20(){return det('写作手册 · 感受、写法与美学',p('起初会白描、叙事、写给你、七言、托物和今昔对照。旅途与请教能带来新写法。以乐写哀需要赴约交稿。写法练到三阶后，掷骰时可直接选用。这里的美学包含风格与流派，示例均为游戏创作。')+[feelings,styles,Object.keys(eyes)].map((arr,i)=>det(['情感','写法','美学'][i]+' · '+arr.length,grouped20(arr,l=>l.map(x=>p('<b>'+x+'</b>　'+(i===2?lensNote86(x):desc(x,i+3)))).join('')))).join(''))}
+function languageGuide20(){return det('写作手册 · 感受、写法与美学',p('起初会白描、叙事、写给你、七言、托物和今昔对照。旅途与请教能带来新写法。以乐写哀需要赴约交稿。累计练习一、三、六次，依次升到一、二、三阶。写法先多一种结尾，再多一种开头。其他各项先在重掷时有机会多一项，再扩展到初掷。三阶精通，才可直接取用并获得成就。这里的美学包含风格与流派，示例均为游戏创作。')+[feelings,styles,Object.keys(eyes)].map((arr,i)=>det(['情感','写法','美学'][i]+' · '+arr.length,grouped20(arr,l=>l.map(x=>p('<b>'+x+'</b>　'+(i===2?lensNote86(x):desc(x,i+3)))).join('')))).join(''))}
 const lensRows86=[
  [
   "把人放回他的处境里，看生计、关系和习惯怎样影响一个动作。",
@@ -2779,7 +2821,7 @@ function seeLens86(names){
  let seen=db.lenses86??=[]
  g.newLens86=names.filter(x=>!seen.includes(x))
  db.lenses86=unique([...seen,...names])}
-function openingKit86(){return det('出发时带着什么',p('你选的六样事物会进入意象骰。写过两次，以后可以直接取用。')+g.initial.map(x=>small(x+' · '+items[x].d)).join('<br>')+p('随身写法')+styles.slice(0,6).map(x=>p(x+'　'+info(x))).join('')+p('熟悉的美学')+g.eyes.map(x=>det(x,lensNote86(x))).join(''))}
+function openingKit86(){return det('出发时带着什么',p('你选的六样事物会进入意象骰。写进诗里六次，就能在行囊中随时取用。')+g.initial.map(x=>small(x+' · '+items[x].d)).join('<br>')+p('随身写法')+styles.slice(0,6).map(x=>p(x+'　'+info(x))).join('')+p('熟悉的美学')+g.eyes.map(x=>det(x,lensNote86(x))).join(''))}
 
 function experiment20(a){
  let [x,y,t,f,s,z]=a,A=items[x].m,B=items[y].m,begin=[...moments82[t].split('/'),A],middle=[B],end=(moods83[f]?.[1]||end84[f]).split('/'),l=eyes[z].slice(1,3).filter(Boolean)
@@ -4002,7 +4044,7 @@ function settle85(){
 function rest85(){
  if(!['town','salon85','meet','introduction','modes'].includes(g.phase))return
  if(g.now85){let x=readingArt86(g.now85)
- if(known(x)){g.practice84??={};g.practice84[x]=(g.practice84[x]||0)+1;masterOne85(4,x,{c:g.c,year:year85()});g.now85.reward='温习「'+x+'」 · '+training85(4,x)}
+ if(known(x)){train86(4,x);masterOne85(4,x,{c:g.c,year:year85()});g.now85.reward='温习「'+x+'」 · '+training85(4,x)}
  else{acquire(x);g.now85.reward='学会「'+x+'」。'+info(x)}
  g.now85.path='study';let copy=g.reads85.find(r=>r.turn===g.turn);if(copy)Object.assign(copy,g.now85)}
  else g.quiet86=true;if(!holiday85())g.known=unique([...g.known,g.sky85]);g.rest85=g.now85?'与'+g.now85.name+'读《'+g.now85.title+'》':holiday85()?'留在'+street[g.c]+'过'+day85():'歇脚，记下'+g.sky85;phase('rest85')}
@@ -4232,8 +4274,8 @@ function scene85(){
  p(o.lead)+text+(o.old?small(o.old):'')+said85(person,o.q)+small('答话后，可以就这首诗应题，或留下来研读。')+'<div class="choices85">'+B(o.a,'answer85(0)')+B(o.b,'answer85(1)')+'</div>'+B('先合上书','close85()'))}
 
 function training85(k,x){
- let n=times84(k,x)
- return x+' · '+n+' 次　'+(k===4?['初见','一阶 · 可选结尾','二阶 · 可选首尾','三阶 · 随时可选'][Math.min(n,3)]:n>=2?'精通 · 随时可选':k===3&&g.learned.includes(x)?'可直接选':'再用一次即可直接选')}
+ let n=times84(k,x),lv=level86(k,x)
+ return x+' · '+n+'/6　'+['初见',k===4?'一阶 · 可选结尾':'一阶 · 重掷时有机会多一项',k===4?'二阶 · 可选首尾':'二阶 · 初掷也有机会多一项','三阶 · 精通，随时可选'][lv]}
 function alt85(j,v){
  let [x,y,t,f,s]=g.a,A=items[x],D=items[y]
  if(s==='七言')return j?D.b===v.at(-1)?D.a:D.b:A.a===v[1]?A.b:A.a
@@ -4249,11 +4291,11 @@ function polish85(v){
  if(k<1||e<k)return v
  let base=[v[k],v[e]],alt=[alt85(0,v),alt85(1,v)]
  g.variants85=base.map((z,i)=>[z,z===alt[i]?(g.a[4]==='七言'?['旧时月色入空庭','一灯还照旧时人'][i]:['天刚亮，街上还没有人','门外又有脚步声'][i]):alt[i]])
- for(let j of [0,1])if(g.verseChoice85[j]&&times84(4,g.a[4])>=2-j)v[j?e:k]=g.variants85[j][1]
+ for(let j of [0,1])if(g.verseChoice85[j]&&level86(4,g.a[4])>=2-j)v[j?e:k]=g.variants85[j][1]
  return v}
-function choose85(j,n){if(g.phase!=='draft'||times84(4,g.a[4])<2-j||![0,1].includes(n)||![0,1].includes(j))return;g.verseChoice85[j]=n;draw(false)}
+function choose85(j,n){if(g.phase!=='draft'||level86(4,g.a[4])<2-j||![0,1].includes(n)||![0,1].includes(j))return;g.verseChoice85[j]=n;draw(false)}
 function choices85(){
- let n=times84(4,g.a[4])
+ let n=level86(4,g.a[4])
  if(!n||!g.variants85)return ''
  return det('练笔 · '+g.a[4]+'　'+(n===1?'选结尾':'选首尾'),(n===1?[1]:[0,1]).map(j=>small(j?'结尾':'开头')+cards(g.variants85[j],(x,k)=>btn(x,k?'另一稿':'原稿','choose85('+j+','+k+')',g.verseChoice85[j]===k))).join(''),true)}
 
