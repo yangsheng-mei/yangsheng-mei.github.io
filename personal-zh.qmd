@@ -24,13 +24,13 @@ lang: zh-CN
 
 ## 独立游戏 {#poets-journey}
 
-### [诗人的旅程](poets-journey.html?v=0.86)
+### [诗人的旅程](poets-journey.html?v=0.86.1)
 
-中文文字游戏 · 试玩版 0.86 · 五十年诗路
+中文文字游戏 · 试玩版 0.86.1 · 明月有信
 
-十五岁那年，你带着六件童年记忆出门。在黄河边听水声，去雁门关和李贺谈诗，或把最喜欢的一节寄回家。往后五十年，每一季都由你决定去留。每隔五年，树下有个熟悉的人等着读你的新作。
+十五岁那年，你带着六件童年记忆出门。若是李白托你给王昌龄捎一首诗，你愿意带它走过几个春秋？往后五十年，每一季都由你决定去哪里、和谁写诗、把哪一节寄回家。
 
-[开始试玩](poets-journey.html?v=0.86){.btn .btn-primary}　[邮件反馈](mailto:ymei3@student.gsu.edu?subject=Poets%20Journey%200.86)
+[开始试玩](poets-journey.html?v=0.86.1){.btn .btn-primary}　[邮件反馈](mailto:ymei3@student.gsu.edu?subject=Poets%20Journey%200.86.1)
 
 [阅读《诗人的骰子》开发手记 01–21](poets-dice.html#index)
 
