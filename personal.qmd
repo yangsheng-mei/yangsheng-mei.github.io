@@ -24,13 +24,13 @@ A family history from Yanmen Pass to Taiyuan, pieced together from household sto
 
 ## Independent game {#poets-journey}
 
-### [The Poet’s Journey](poets-journey.html?v=0.83)
+### [The Poet’s Journey](poets-journey.html?v=0.86)
 
-Chinese-language text game · Playtest 0.83 · Ten Years Beneath the Tree
+Chinese-language text game · Playtest 0.86 · Fifty Years on the Road
 
-At fifteen, you set out with six memories of childhood. Listen for a familiar voice on the Yellow River, write with Li He at Yanmen Pass, or spend all ten years in your hometown. Write one poem each year. Every five years, meet your younger self beneath a tree.
+At fifteen, you leave home with six childhood memories. Listen to the Yellow River, talk poetry with Li He at Yanmen Pass, or send a favorite stanza home. Each season for the next fifty years, you decide whether to stay or move on. Every five years, your younger self waits beneath a tree to read what you’ve written.
 
-[Play in Chinese](poets-journey.html?v=0.83){.btn .btn-primary} · [Send feedback](mailto:ymei3@student.gsu.edu?subject=Poets%20Journey%200.83)
+[Play in Chinese](poets-journey.html?v=0.86){.btn .btn-primary} · [Send feedback](mailto:ymei3@student.gsu.edu?subject=Poets%20Journey%200.86)
 
 [Read the original design journal for The Poet’s Dice (in Chinese)](poets-dice.html#index)
 
