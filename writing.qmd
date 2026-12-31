@@ -4,4 +4,4 @@ pagetitle: "Writing"
 lang: en
 ---
 
-My writing is now part of [Beyond Economics](personal.qmd#writing).
+My writing is now part of [About Me](personal.qmd#writing).

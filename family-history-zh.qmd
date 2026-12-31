@@ -11,7 +11,7 @@ format:
 :::: {.family-history}
 
 ::: {.article-links}
-[学术之外](personal-zh.qmd) · [Read in English](family-history.qmd){lang=en hreflang=en}
+[关于我](personal-zh.qmd) · [Read in English](family-history.qmd){lang=en hreflang=en}
 :::
 
 <blockquote style="margin:20px 0;padding:4px 0 4px 14px;border-left:2px solid #b79078;color:#4d3227">

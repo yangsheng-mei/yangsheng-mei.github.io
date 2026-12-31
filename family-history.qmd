@@ -11,7 +11,7 @@ format:
 :::: {.family-history}
 
 ::: {.article-links}
-[Beyond Economics](personal.qmd) · [阅读中文原文](family-history-zh.qmd){lang=zh-CN hreflang=zh-CN}
+[About Me](personal.qmd) · [阅读中文原文](family-history-zh.qmd){lang=zh-CN hreflang=zh-CN}
 :::
 
 <blockquote style="margin:20px 0;padding:4px 0 4px 14px;border-left:2px solid #b79078;color:#4d3227">

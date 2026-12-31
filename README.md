@@ -3,7 +3,7 @@
 Quarto source for https://yangshengmei.com. GitHub Actions renders and publishes pushes to main.
 
 ## Structure
-English is the default. Every main page has a Chinese counterpart named `*-zh.qmd`. The language control preserves the current section. English navigation: Home, Research, Teaching, Urban Memory, CV, Beyond Economics, Contact. Writing and MMA are grouped under Beyond Economics; the old URLs remain as short forwarding pages.
+English is the default. Every main page has a Chinese counterpart named `*-zh.qmd`. The language control preserves the current section. English navigation: Home, Research, Teaching, Urban Memory, CV, About Me, Contact. Writing and MMA are grouped under About Me; the old URLs remain as short forwarding pages.
 
 ## Updating content
 Edit the corresponding English and Chinese `.qmd` pages together. `navigation.html` localizes navigation and maps language pairs. `styles.css` controls the shared layout.

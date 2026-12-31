@@ -1,6 +1,6 @@
 ---
-title: "学术之外"
-pagetitle: "学术之外"
+title: "关于我"
+pagetitle: "关于我"
 lang: zh-CN
 ---
 
@@ -10,12 +10,6 @@ lang: zh-CN
 
 我用中文写作，关注诗歌、历史与地方经验。我偏爱精确与克制的表达：一个细小的意象，也可以承载时间和失去的感受。
 
-### [此吾家老人也](household-zh.qmd)
-
-读罗友枝《最后的皇族》。从康熙认出一位故人的那句话，写到曹家的包衣身份、保罗的一封短信，以及一台受命替主人写家史的机器。
-
-[阅读中文原文](household-zh.qmd) · [Read in English](household.qmd){lang=en hreflang=en}
-
 ### [空对西风数去鸦](family-history-zh.qmd)
 
 一部从雁门关写起的家族记忆，从山阴元营的旧宅、明代的选簿，写到在太原长大的那些年。
@@ -24,13 +18,13 @@ lang: zh-CN
 
 ## 独立游戏 {#poets-journey}
 
-### [诗人的旅程](poets-journey.html?v=0.86.1)
+### [诗人的旅程](poets-journey.html?v=0.86.3)
 
-中文文字游戏 · 试玩版 0.86.1 · 明月有信
+中文文字游戏 · 试玩版 0.86.3 · 山河有信
 
 十五岁那年，你带着六件童年记忆出门。若是李白托你给王昌龄捎一首诗，你愿意带它走过几个春秋？往后五十年，每一季都由你决定去哪里、和谁写诗、把哪一节寄回家。
 
-[开始试玩](poets-journey.html?v=0.86.1){.btn .btn-primary}　[邮件反馈](mailto:ymei3@student.gsu.edu?subject=Poets%20Journey%200.86.1)
+[开始试玩](poets-journey.html?v=0.86.3){.btn .btn-primary}　[邮件反馈](mailto:ymei3@student.gsu.edu?subject=Poets%20Journey%200.86.3)
 
 [阅读《诗人的骰子》开发手记 01–21](poets-dice.html#index)
 

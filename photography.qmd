@@ -1,9 +1,9 @@
 ---
-title: "Beyond Economics"
+title: "About Me"
 lang: en
 ---
 
-[Continue to Beyond Economics](personal.qmd)
+[Continue to About Me](personal.qmd)
 
 ```{=html}
 <script>location.replace("personal.html")</script>
