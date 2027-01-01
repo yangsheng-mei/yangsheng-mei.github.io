@@ -18,13 +18,13 @@ lang: zh-CN
 
 ## 独立游戏 {#poets-journey}
 
-### [诗人的旅程](poets-journey.html?v=0.86.3)
+### [诗人的旅程](poets-journey.html?v=0.87)
 
-中文文字游戏 · 试玩版 0.86.3 · 山河有信
+中文文字游戏 · 试玩版 0.87 · 同看一场雨
 
-十五岁那年，你带着六件童年记忆出门。若是李白托你给王昌龄捎一首诗，你愿意带它走过几个春秋？往后五十年，每一季都由你决定去哪里、和谁写诗、把哪一节寄回家。
+你和一位诗人在檐下躲雨。你记住了什么？他又记住了什么？你可以只聊几句，也可以各写一首，夜里听祖先读诗。往后五十年，每一季都由你决定去留。五年后再回来，城里的人或许还有下文。
 
-[开始试玩](poets-journey.html?v=0.86.3){.btn .btn-primary}　[邮件反馈](mailto:ymei3@student.gsu.edu?subject=Poets%20Journey%200.86.3)
+[开始试玩](poets-journey.html?v=0.87){.btn .btn-primary}　[邮件反馈](mailto:ymei3@student.gsu.edu?subject=Poets%20Journey%200.87)
 
 [阅读《诗人的骰子》开发手记 01–21](poets-dice.html#index)
 

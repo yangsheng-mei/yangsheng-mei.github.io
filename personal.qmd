@@ -18,13 +18,13 @@ A family history from Yanmen Pass to Taiyuan, pieced together from household sto
 
 ## Independent game {#poets-journey}
 
-### [The Poet’s Journey](poets-journey.html?v=0.86.3)
+### [The Poet’s Journey](poets-journey.html?v=0.87)
 
-Chinese-language text game · Playtest 0.86.3 · Letters from the Road
+Chinese-language text game · Playtest 0.87 · Watching the Same Rain
 
-At fifteen, you leave home with six childhood memories. If Li Bai asks you to carry a poem to Wang Changling, how many seasons will you keep it safe? Over fifty years, choose where to travel, whom to write with, and which stanza to send home.
+You and a poet take shelter under the same eaves. What will each of you remember about the rain? Stay for a chat, or each write a poem and listen as your ancestors read both that night. For fifty years, you choose each season whether to stay or move on. Come back five years later and you may hear how an old story ends.
 
-[Play in Chinese](poets-journey.html?v=0.86.3){.btn .btn-primary} · [Send feedback](mailto:ymei3@student.gsu.edu?subject=Poets%20Journey%200.86.3)
+[Play in Chinese](poets-journey.html?v=0.87){.btn .btn-primary} · [Send feedback](mailto:ymei3@student.gsu.edu?subject=Poets%20Journey%200.87)
 
 [Read the original design journal for The Poet’s Dice (in Chinese)](poets-dice.html#index)
 
